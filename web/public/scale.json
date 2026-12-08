@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-07T18:58:28.773949211Z",
+  "generatedAt": "2026-12-08T18:00:39.236604066Z",
   "start": "2025-12-31",
-  "end": "2026-12-07",
+  "end": "2026-12-08",
   "clouds": [
     {
       "cloud": "gcp",
       "groupKind": "job",
       "note": "Cost per prow job from the BigQuery billing export label `prow_k8s_io_job`, net of committed-use/sustained-use discounts (tax and adjustments excluded). Only jobs whose name contains \"scale\" or \"performance\" are shown. The label only exists from 2026-04-28 onwards — for older months use the project view.",
       "currency": "USD",
-      "total": 196387.6301,
-      "totalGross": 281005.3121,
+      "total": 197362.7806,
+      "totalGross": 282422.6971,
       "groups": [
         {
           "name": "ci-kubernetes-e2e-gce-scale-performance-5000",
-          "cost": 46375.6196,
-          "gross": 62972.4564,
-          "activeDays": 108,
-          "costPerActiveDay": 429.4039,
+          "cost": 46768.6299,
+          "gross": 63504.6928,
+          "activeDays": 109,
+          "costPerActiveDay": 429.07,
           "breakdown": [
             {
               "name": "E2 Instance Core running in Americas",
-              "cost": 27448.9139
+              "cost": 27667.9671
             },
             {
               "name": "E2 Instance Ram running in Americas",
-              "cost": 14717.0151
+              "cost": 14834.4695
             },
             {
               "name": "Regional Internal Passthrough Network Load Balancer Outbound Data Processing for South Carolina (us-east1)",
-              "cost": 974.6426
+              "cost": 984.8595
             },
             {
               "name": "Network Inter Zone Data Transfer Out",
-              "cost": 883.9085
+              "cost": 893.0545
             },
             {
               "name": "C4 Instance Core running in Americas",
@@ -40,7 +40,7 @@
             },
             {
               "name": "C4D Instance Core running in Americas",
-              "cost": 522.6884
+              "cost": 542.1764
             },
             {
               "name": "C4 Instance Ram running in Americas",
@@ -48,19 +48,19 @@
             },
             {
               "name": "Other",
-              "cost": 268.4531
+              "cost": 272.0265
             },
             {
               "name": "C3 Instance Core running in Americas",
-              "cost": 268.3491
+              "cost": 270.9928
             },
             {
               "name": "C4D Instance Ram running in Americas",
-              "cost": 232.4555
+              "cost": 241.1224
             },
             {
               "name": "Network Inter Region Data Transfer Out from Americas to Americas",
-              "cost": 91.9457
+              "cost": 94.7135
             },
             {
               "name": "C3 Instance Ram running in Americas",
@@ -490,7 +490,7 @@
             },
             {
               "date": "2026-11-29",
-              "cost": 397.5805
+              "cost": 397.5804
             },
             {
               "date": "2026-12-01",
@@ -503,23 +503,27 @@
             {
               "date": "2026-12-05",
               "cost": 385.6544
+            },
+            {
+              "date": "2026-12-07",
+              "cost": 393.0104
             }
           ]
         },
         {
           "name": "ci-kubernetes-e2e-gce-scale-performance-5000-experimental",
-          "cost": 39692.9018,
-          "gross": 54300.6111,
+          "cost": 39999.4349,
+          "gross": 54718.9227,
           "activeDays": 4,
-          "costPerActiveDay": 9923.2255,
+          "costPerActiveDay": 9999.8587,
           "breakdown": [
             {
               "name": "E2 Instance Core running in Americas",
-              "cost": 22281.4499
+              "cost": 22453.0913
             },
             {
               "name": "E2 Instance Ram running in Americas",
-              "cost": 11946.7421
+              "cost": 12039.1759
             },
             {
               "name": "C4 Instance Core running in Americas",
@@ -527,11 +531,11 @@
             },
             {
               "name": "Network Inter Zone Data Transfer Out",
-              "cost": 1071.2446
+              "cost": 1075.544
             },
             {
               "name": "Regional Internal Passthrough Network Load Balancer Outbound Data Processing for South Carolina (us-east1)",
-              "cost": 981.375
+              "cost": 989.1052
             },
             {
               "name": "C4 Instance Ram running in Americas",
@@ -539,23 +543,23 @@
             },
             {
               "name": "C4D Instance Core running in Americas",
-              "cost": 238.1973
+              "cost": 254.6474
             },
             {
               "name": "Other",
-              "cost": 207.9894
+              "cost": 210.9322
             },
             {
               "name": "C3 Instance Core running in Americas",
-              "cost": 188.8642
+              "cost": 190.7955
             },
             {
               "name": "C4D Instance Ram running in Americas",
-              "cost": 105.9334
+              "cost": 112.7903
             },
             {
               "name": "Network Inter Region Data Transfer Out from Americas to Americas",
-              "cost": 102.1162
+              "cost": 104.3634
             },
             {
               "name": "C3 Instance Ram running in Americas",
@@ -882,6 +886,10 @@
             {
               "date": "2026-12-04",
               "cost": 387.9537
+            },
+            {
+              "date": "2026-12-07",
+              "cost": 306.5331
             }
           ]
         },
@@ -1341,46 +1349,46 @@
         },
         {
           "name": "ci-kubernetes-e2e-gce-scale-performance-100",
-          "cost": 19607.3846,
-          "gross": 36075.0098,
-          "activeDays": 222,
-          "costPerActiveDay": 88.3216,
+          "cost": 19706.3224,
+          "gross": 36257.0229,
+          "activeDays": 223,
+          "costPerActiveDay": 88.3692,
           "breakdown": [
             {
               "name": "E2 Instance Core running in Americas",
-              "cost": 7126.1829
+              "cost": 7162.4379
             },
             {
               "name": "C4 Instance Core running in Americas",
-              "cost": 3940.342
+              "cost": 3959.6376
             },
             {
               "name": "E2 Instance Ram running in Americas",
-              "cost": 3821.5723
+              "cost": 3841.0009
             },
             {
               "name": "C3 Instance Core running in Americas",
-              "cost": 1840.2318
+              "cost": 1849.5776
             },
             {
               "name": "C4 Instance Ram running in Americas",
-              "cost": 1679.2449
+              "cost": 1687.5941
             },
             {
               "name": "C3 Instance Ram running in Americas",
-              "cost": 836.4896
+              "cost": 840.8911
             },
             {
               "name": "Other",
-              "cost": 163.5789
+              "cost": 164.4139
             },
             {
               "name": "Network Inter Region Data Transfer Out from Americas to Americas",
-              "cost": 122.5176
+              "cost": 123.0688
             },
             {
               "name": "Network Inter Zone Data Transfer Out",
-              "cost": 73.7623
+              "cost": 74.2382
             },
             {
               "name": "Regional Internal Passthrough Network Load Balancer Outbound Data Processing for South Carolina (us-east1)",
@@ -2134,7 +2142,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 214.9055
+              "cost": 237.4323
             },
             {
               "date": "2026-11-01",
@@ -2278,11 +2286,11 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 76.9062
+              "cost": 78.7079
             },
             {
               "date": "2026-12-07",
-              "cost": 6.1608
+              "cost": 80.7701
             }
           ]
         },
@@ -2478,142 +2486,55 @@
           ]
         },
         {
-          "name": "pull-perf-tests-gce-master-scale-performance-5000",
-          "cost": 3004.2856,
-          "gross": 4063.1895,
-          "activeDays": 7,
-          "costPerActiveDay": 429.1837,
-          "breakdown": [
-            {
-              "name": "E2 Instance Core running in Americas",
-              "cost": 1740.1699
-            },
-            {
-              "name": "E2 Instance Ram running in Americas",
-              "cost": 933.0739
-            },
-            {
-              "name": "C4D Instance Core running in Americas",
-              "cost": 82.5491
-            },
-            {
-              "name": "Regional Internal Passthrough Network Load Balancer Outbound Data Processing for South Carolina (us-east1)",
-              "cost": 68.6548
-            },
-            {
-              "name": "Network Inter Zone Data Transfer Out",
-              "cost": 63.9639
-            },
-            {
-              "name": "C4D Instance Ram running in Americas",
-              "cost": 36.712
-            },
-            {
-              "name": "Other",
-              "cost": 22.5871
-            },
-            {
-              "name": "C3 Instance Core running in Americas",
-              "cost": 19.0966
-            },
-            {
-              "name": "C4 Instance Core running in Americas",
-              "cost": 16.3413
-            },
-            {
-              "name": "Network Inter Region Data Transfer Out from Americas to Americas",
-              "cost": 11.9256
-            },
-            {
-              "name": "C4 Instance Ram running in Americas",
-              "cost": 6.9645
-            },
-            {
-              "name": "C3 Instance Ram running in Americas",
-              "cost": 2.2469
-            }
-          ],
-          "daily": [
-            {
-              "date": "2026-04-30",
-              "cost": 429.4981
-            },
-            {
-              "date": "2026-05-08",
-              "cost": 444.154
-            },
-            {
-              "date": "2026-10-08",
-              "cost": 681.4353
-            },
-            {
-              "date": "2026-10-19",
-              "cost": 737.6142
-            },
-            {
-              "date": "2026-10-20",
-              "cost": 329.1694
-            },
-            {
-              "date": "2026-11-27",
-              "cost": 250.5326
-            },
-            {
-              "date": "2026-11-28",
-              "cost": 131.882
-            }
-          ]
-        },
-        {
           "name": "ci-kubernetes-e2e-gce-scale-correctness-2000",
-          "cost": 2909.497,
-          "gross": 4636.4029,
-          "activeDays": 41,
-          "costPerActiveDay": 70.9633,
+          "cost": 3036.599,
+          "gross": 4831.5478,
+          "activeDays": 42,
+          "costPerActiveDay": 72.3,
           "breakdown": [
             {
               "name": "E2 Instance Core running in Americas",
-              "cost": 1768.1841
+              "cost": 1845.1214
             },
             {
               "name": "E2 Instance Ram running in Americas",
-              "cost": 948.2703
+              "cost": 989.6001
             },
             {
               "name": "C4D Instance Core running in Americas",
-              "cost": 87.0684
+              "cost": 91.1314
             },
             {
               "name": "C4D Instance Ram running in Americas",
-              "cost": 38.7223
+              "cost": 40.5293
             },
             {
               "name": "C3 Instance Core running in Americas",
-              "cost": 23.6146
+              "cost": 24.7355
             },
             {
               "name": "Other",
-              "cost": 15.9111
+              "cost": 16.5723
             },
             {
               "name": "C3 Instance Ram running in Americas",
-              "cost": 10.7351
+              "cost": 11.2447
             },
             {
               "name": "Network Inter Zone Data Transfer Out",
-              "cost": 8.4888
+              "cost": 8.8608
             },
             {
               "name": "Network Internet Data Transfer Out from Americas to Americas",
-              "cost": 5.5906
+              "cost": 5.7492
+            },
+            {
+              "name": "Regional Internal Passthrough Network Load Balancer Outbound Data Processing for South Carolina (us-east1)",
+              "cost": 1.5679
             },
             {
               "name": "Network Inter Region Data Transfer Out from Americas to Americas",
               "cost": 1.4522
-            },
-            {
-              "name": "Regional Internal Passthrough Network Load Balancer Outbound Data Processing for South Carolina (us-east1)",
-              "cost": 1.4253
             },
             {
               "name": "Regional External Passthrough Network Load Balancer Outbound Data Processing for South Carolina (us-east1)",
@@ -2639,7 +2560,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 420.4235
+              "cost": 480.484
             },
             {
               "date": "2026-11-01",
@@ -2783,7 +2704,98 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 46.8245
+              "cost": 56.2017
+            },
+            {
+              "date": "2026-12-07",
+              "cost": 57.6643
+            }
+          ]
+        },
+        {
+          "name": "pull-perf-tests-gce-master-scale-performance-5000",
+          "cost": 3004.2856,
+          "gross": 4063.1895,
+          "activeDays": 7,
+          "costPerActiveDay": 429.1837,
+          "breakdown": [
+            {
+              "name": "E2 Instance Core running in Americas",
+              "cost": 1740.1699
+            },
+            {
+              "name": "E2 Instance Ram running in Americas",
+              "cost": 933.0739
+            },
+            {
+              "name": "C4D Instance Core running in Americas",
+              "cost": 82.5491
+            },
+            {
+              "name": "Regional Internal Passthrough Network Load Balancer Outbound Data Processing for South Carolina (us-east1)",
+              "cost": 68.6548
+            },
+            {
+              "name": "Network Inter Zone Data Transfer Out",
+              "cost": 63.9639
+            },
+            {
+              "name": "C4D Instance Ram running in Americas",
+              "cost": 36.712
+            },
+            {
+              "name": "Other",
+              "cost": 22.5871
+            },
+            {
+              "name": "C3 Instance Core running in Americas",
+              "cost": 19.0966
+            },
+            {
+              "name": "C4 Instance Core running in Americas",
+              "cost": 16.3413
+            },
+            {
+              "name": "Network Inter Region Data Transfer Out from Americas to Americas",
+              "cost": 11.9256
+            },
+            {
+              "name": "C4 Instance Ram running in Americas",
+              "cost": 6.9645
+            },
+            {
+              "name": "C3 Instance Ram running in Americas",
+              "cost": 2.2469
+            }
+          ],
+          "daily": [
+            {
+              "date": "2026-04-30",
+              "cost": 429.4981
+            },
+            {
+              "date": "2026-05-08",
+              "cost": 444.154
+            },
+            {
+              "date": "2026-10-08",
+              "cost": 681.4353
+            },
+            {
+              "date": "2026-10-19",
+              "cost": 737.6142
+            },
+            {
+              "date": "2026-10-20",
+              "cost": 329.1694
+            },
+            {
+              "date": "2026-11-27",
+              "cost": 250.5326
+            },
+            {
+              "date": "2026-11-28",
+              "cost": 131.882
             }
           ]
         },
@@ -2868,46 +2880,46 @@
         },
         {
           "name": "ci-kubernetes-e2e-gce-scale-performance-100-1-36",
-          "cost": 1945.2855,
-          "gross": 3521.4772,
+          "cost": 1951.9796,
+          "gross": 3534.7147,
           "activeDays": 104,
-          "costPerActiveDay": 18.7047,
+          "costPerActiveDay": 18.769,
           "breakdown": [
             {
               "name": "E2 Instance Core running in Americas",
-              "cost": 704.3448
+              "cost": 706.7871
             },
             {
               "name": "C4 Instance Core running in Americas",
-              "cost": 392.6136
+              "cost": 393.9125
             },
             {
               "name": "E2 Instance Ram running in Americas",
-              "cost": 377.6901
+              "cost": 378.9997
             },
             {
               "name": "C3 Instance Core running in Americas",
-              "cost": 182.5587
+              "cost": 183.2041
             },
             {
               "name": "C4 Instance Ram running in Americas",
-              "cost": 167.3309
+              "cost": 167.8845
             },
             {
               "name": "C3 Instance Ram running in Americas",
-              "cost": 82.993
+              "cost": 83.2865
             },
             {
               "name": "Other",
-              "cost": 16.5105
+              "cost": 16.5763
             },
             {
               "name": "Network Inter Region Data Transfer Out from Americas to Americas",
-              "cost": 13.9904
+              "cost": 14.0451
             },
             {
               "name": "Network Inter Zone Data Transfer Out",
-              "cost": 6.6781
+              "cost": 6.7084
             },
             {
               "name": "Regional Internal Passthrough Network Load Balancer Outbound Data Processing for South Carolina (us-east1)",
@@ -3661,7 +3673,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 17.7796
+              "cost": 19.9963
             },
             {
               "date": "2026-11-01",
@@ -3806,55 +3818,55 @@
             {
               "date": "2026-12-06",
               "cost": 4.4789
+            },
+            {
+              "date": "2026-12-07",
+              "cost": 4.4774
             }
           ]
         },
         {
           "name": "ci-kubernetes-e2e-gce-scale-correctness-100",
-          "cost": 1547.3866,
-          "gross": 2869.0582,
-          "activeDays": 68,
-          "costPerActiveDay": 22.7557,
+          "cost": 1574.8897,
+          "gross": 2917.7724,
+          "activeDays": 69,
+          "costPerActiveDay": 22.8245,
           "breakdown": [
             {
               "name": "E2 Instance Core running in Americas",
-              "cost": 562.7718
+              "cost": 572.6126
             },
             {
               "name": "E2 Instance Ram running in Americas",
-              "cost": 301.768
+              "cost": 307.0629
             },
             {
               "name": "C4 Instance Core running in Americas",
-              "cost": 295.8234
+              "cost": 301.0666
             },
             {
               "name": "C3 Instance Core running in Americas",
-              "cost": 162.4548
+              "cost": 165.4633
             },
             {
               "name": "C4 Instance Ram running in Americas",
-              "cost": 125.9536
+              "cost": 128.2515
             },
             {
               "name": "C3 Instance Ram running in Americas",
-              "cost": 73.8524
+              "cost": 75.2201
             },
             {
               "name": "Other",
-              "cost": 10.5698
+              "cost": 10.7561
             },
             {
               "name": "Network Inter Region Data Transfer Out from Americas to Americas",
-              "cost": 10.0359
+              "cost": 10.2204
             },
             {
               "name": "Network Inter Zone Data Transfer Out",
-              "cost": 4.1532
-            },
-            {
-              "name": "Network Internet Data Transfer Out from Americas to Americas",
-              "cost": 0.0037
+              "cost": 4.2362
             }
           ],
           "daily": [
@@ -3984,7 +3996,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 61.0343
+              "cost": 67.9548
             },
             {
               "date": "2026-11-01",
@@ -4100,7 +4112,7 @@
             },
             {
               "date": "2026-11-29",
-              "cost": 23.0625
+              "cost": 23.0626
             },
             {
               "date": "2026-11-30",
@@ -4128,11 +4140,11 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 19.1446
+              "cost": 20.1796
             },
             {
               "date": "2026-12-07",
-              "cost": 2.0331
+              "cost": 21.5806
             }
           ]
         },
@@ -4809,46 +4821,46 @@
         },
         {
           "name": "ci-kubernetes-e2e-gce-scale-performance-100-1-37",
-          "cost": 1343.4526,
-          "gross": 2422.4174,
+          "cost": 1352.322,
+          "gross": 2439.9522,
           "activeDays": 114,
-          "costPerActiveDay": 11.7847,
+          "costPerActiveDay": 11.8625,
           "breakdown": [
             {
               "name": "E2 Instance Core running in Americas",
-              "cost": 490.052
+              "cost": 493.2878
             },
             {
               "name": "C4 Instance Core running in Americas",
-              "cost": 263.9449
+              "cost": 265.6735
             },
             {
               "name": "E2 Instance Ram running in Americas",
-              "cost": 262.7899
+              "cost": 264.525
             },
             {
               "name": "C3 Instance Core running in Americas",
-              "cost": 128.0933
+              "cost": 128.9382
             },
             {
               "name": "C4 Instance Ram running in Americas",
-              "cost": 112.494
+              "cost": 113.2307
             },
             {
               "name": "C3 Instance Ram running in Americas",
-              "cost": 58.2333
+              "cost": 58.6174
             },
             {
               "name": "Other",
-              "cost": 12.1067
+              "cost": 12.1931
             },
             {
               "name": "Network Inter Region Data Transfer Out from Americas to Americas",
-              "cost": 10.2549
+              "cost": 10.3281
             },
             {
               "name": "Network Inter Zone Data Transfer Out",
-              "cost": 4.7755
+              "cost": 4.8201
             },
             {
               "name": "Regional Internal Passthrough Network Load Balancer Outbound Data Processing for South Carolina (us-east1)",
@@ -5186,7 +5198,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 35.781
+              "cost": 40.2002
             },
             {
               "date": "2026-11-01",
@@ -5230,7 +5242,7 @@
             },
             {
               "date": "2026-11-11",
-              "cost": 9.3231
+              "cost": 9.323
             },
             {
               "date": "2026-11-12",
@@ -5331,6 +5343,10 @@
             {
               "date": "2026-12-06",
               "cost": 4.2967
+            },
+            {
+              "date": "2026-12-07",
+              "cost": 4.4503
             }
           ]
         },
@@ -7363,6 +7379,57 @@
           ]
         },
         {
+          "name": "ci-kubernetes-e2e-gce-scale-performance-100-1-38",
+          "cost": 6.5007,
+          "gross": 10.1925,
+          "activeDays": 1,
+          "costPerActiveDay": 6.5007,
+          "breakdown": [
+            {
+              "name": "E2 Instance Core running in Americas",
+              "cost": 2.3498
+            },
+            {
+              "name": "C4 Instance Core running in Americas",
+              "cost": 1.44
+            },
+            {
+              "name": "E2 Instance Ram running in Americas",
+              "cost": 1.2756
+            },
+            {
+              "name": "C4 Instance Ram running in Americas",
+              "cost": 0.6239
+            },
+            {
+              "name": "C3 Instance Core running in Americas",
+              "cost": 0.4682
+            },
+            {
+              "name": "C3 Instance Ram running in Americas",
+              "cost": 0.2128
+            },
+            {
+              "name": "Other",
+              "cost": 0.0582
+            },
+            {
+              "name": "Network Inter Region Data Transfer Out from Americas to Americas",
+              "cost": 0.0384
+            },
+            {
+              "name": "Network Inter Zone Data Transfer Out",
+              "cost": 0.0338
+            }
+          ],
+          "daily": [
+            {
+              "date": "2026-12-07",
+              "cost": 6.5007
+            }
+          ]
+        },
+        {
           "name": "pull-kops-gce-cos-master-scale-correctness-100",
           "cost": 0.7484,
           "gross": 1.4918,
@@ -7417,55 +7484,55 @@
       "breakdown": [
         {
           "name": "E2 Instance Core running in Americas",
-          "cost": 107538.2433
+          "cost": 108059.9989
         },
         {
           "name": "E2 Instance Ram running in Americas",
-          "cost": 57660.0363
+          "cost": 57940.2981
         },
         {
           "name": "C4 Instance Core running in Americas",
-          "cost": 9751.1133
+          "cost": 9780.1196
         },
         {
           "name": "C4 Instance Ram running in Americas",
-          "cost": 4155.6282
+          "cost": 4168.1895
         },
         {
           "name": "C3 Instance Core running in Americas",
-          "cost": 3853.4474
+          "cost": 3873.4561
         },
         {
           "name": "Network Inter Zone Data Transfer Out",
-          "cost": 3817.1431
+          "cost": 3831.6281
         },
         {
           "name": "Regional Internal Passthrough Network Load Balancer Outbound Data Processing for South Carolina (us-east1)",
-          "cost": 3687.2161
+          "cost": 3705.3058
         },
         {
           "name": "C4D Instance Core running in Americas",
-          "cost": 1887.443
+          "cost": 1927.4441
         },
         {
           "name": "C3 Instance Ram running in Americas",
-          "cost": 1489.2941
+          "cost": 1496.4633
         },
         {
           "name": "Other",
-          "cost": 1164.0067
+          "cost": 1172.4158
         },
         {
           "name": "C4D Instance Ram running in Americas",
-          "cost": 839.4032
+          "cost": 856.734
         },
         {
           "name": "Network Inter Region Data Transfer Out from Americas to Americas",
-          "cost": 526.0474
+          "cost": 531.9644
         },
         {
           "name": "Other",
-          "cost": 18.608
+          "cost": 18.7629
         }
       ],
       "daily": [
@@ -8215,7 +8282,7 @@
         },
         {
           "date": "2026-10-31",
-          "cost": 1119.2304
+          "cost": 1215.3741
         },
         {
           "date": "2026-11-01",
@@ -8259,7 +8326,7 @@
         },
         {
           "date": "2026-11-11",
-          "cost": 1712.8686
+          "cost": 1712.8685
         },
         {
           "date": "2026-11-12",
@@ -8359,11 +8426,11 @@
         },
         {
           "date": "2026-12-06",
-          "cost": 159.5635
+          "cost": 171.7774
         },
         {
           "date": "2026-12-07",
-          "cost": 8.1939
+          "cost": 874.9869
         }
       ],
       "monthly": [
@@ -8399,18 +8466,18 @@
         },
         {
           "month": "2026-10",
-          "cost": 22504.8401,
-          "gross": 33698.9927
+          "cost": 22600.9838,
+          "gross": 33880.0662
         },
         {
           "month": "2026-11",
-          "cost": 24833.6606,
-          "gross": 35180.1468
+          "cost": 24833.6605,
+          "gross": 35180.1467
         },
         {
           "month": "2026-12",
-          "cost": 5482.0965,
-          "gross": 7816.514
+          "cost": 6361.1034,
+          "gross": 9052.8256
         }
       ]
     },
@@ -8419,31 +8486,31 @@
       "groupKind": "project",
       "note": "The same spend seen through the dedicated scale projects (every project id containing \"scale\"), which covers the whole year — unlike the job label, which only exists from 2026-04-28. Net of committed-use/sustained-use discounts.",
       "currency": "USD",
-      "total": 519578.5079,
-      "totalGross": 734489.3669,
+      "total": 521084.6455,
+      "totalGross": 736645.1243,
       "groups": [
         {
           "name": "k8s-infra-e2e-boskos-scale-28",
-          "cost": 101506.7453,
-          "gross": 137649.7991,
+          "cost": 101612.5487,
+          "gross": 137817.1489,
           "activeDays": 40,
-          "costPerActiveDay": 2537.6686,
+          "costPerActiveDay": 2540.3137,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 89101.4545
+              "cost": 89176.3563
             },
             {
               "name": "Networking",
-              "cost": 10196.6112
+              "cost": 10226.7709
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 1479.3707
+              "cost": 1479.8834
             },
             {
               "name": "Cloud Storage",
-              "cost": 729.0317
+              "cost": 729.2609
             },
             {
               "name": "Cloud Logging",
@@ -9669,7 +9736,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 666.1561
+              "cost": 761.2414
             },
             {
               "date": "2026-11-01",
@@ -9745,7 +9812,7 @@
             },
             {
               "date": "2026-11-19",
-              "cost": 451.4041
+              "cost": 451.4042
             },
             {
               "date": "2026-11-20",
@@ -9785,7 +9852,7 @@
             },
             {
               "date": "2026-11-29",
-              "cost": 500.1509
+              "cost": 500.1508
             },
             {
               "date": "2026-11-30",
@@ -9813,40 +9880,44 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 81.7663
+              "cost": 91.8089
             },
             {
               "date": "2026-12-07",
-              "cost": 0.1869
+              "cost": 0.8589
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0035
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-30",
-          "cost": 93462.5059,
-          "gross": 126942.3941,
+          "cost": 93556.1795,
+          "gross": 127065.3162,
           "activeDays": 29,
-          "costPerActiveDay": 3222.845,
+          "costPerActiveDay": 3226.0752,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 81731.0092
+              "cost": 81792.9093
             },
             {
               "name": "Networking",
-              "cost": 9467.0223
+              "cost": 9497.6166
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 1436.582
+              "cost": 1437.3243
             },
             {
               "name": "Cloud Storage",
-              "cost": 769.2155
+              "cost": 769.4612
             },
             {
               "name": "Artifact Registry",
-              "cost": 58.4895
+              "cost": 58.6807
             },
             {
               "name": "Cloud Logging",
@@ -11072,7 +11143,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 3.6596
+              "cost": 4.0503
             },
             {
               "date": "2026-11-01",
@@ -11216,40 +11287,44 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 1.0364
+              "cost": 1.1891
             },
             {
               "date": "2026-12-07",
-              "cost": 0.0707
+              "cost": 93.0709
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.13
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-scale-5k-project",
-          "cost": 83614.2783,
-          "gross": 112528.2471,
-          "activeDays": 174,
-          "costPerActiveDay": 480.5418,
+          "cost": 84018.1941,
+          "gross": 113088.8664,
+          "activeDays": 175,
+          "costPerActiveDay": 480.104,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 72962.8099
+              "cost": 73279.3292
             },
             {
               "name": "Networking",
-              "cost": 8521.4119
+              "cost": 8606.8703
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 1341.5364
+              "cost": 1343.3123
             },
             {
               "name": "Cloud Storage",
-              "cost": 782.3621
+              "cost": 782.5044
             },
             {
               "name": "Artifact Registry",
-              "cost": 5.9635
+              "cost": 5.9834
             },
             {
               "name": "Cloud Logging",
@@ -12475,7 +12550,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 472.9607
+              "cost": 473.4425
             },
             {
               "date": "2026-11-01",
@@ -12619,36 +12694,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 73.9252
+              "cost": 74.033
             },
             {
               "date": "2026-12-07",
-              "cost": 0.108
+              "cost": 403.0719
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.3623
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-29",
-          "cost": 81312.2558,
-          "gross": 109606.2401,
-          "activeDays": 188,
-          "costPerActiveDay": 432.512,
+          "cost": 81807.6519,
+          "gross": 110285.6613,
+          "activeDays": 189,
+          "costPerActiveDay": 432.8447,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 70719.9699
+              "cost": 71124.8082
             },
             {
               "name": "Networking",
-              "cost": 8372.6054
+              "cost": 8460.999
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 1261.035
+              "cost": 1262.9208
             },
             {
               "name": "Cloud Storage",
-              "cost": 958.5263
+              "cost": 958.8047
             },
             {
               "name": "Cloud Logging",
@@ -13874,7 +13953,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 3.0972
+              "cost": 3.4592
             },
             {
               "date": "2026-11-01",
@@ -14018,36 +14097,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 0.754
+              "cost": 0.9362
             },
             {
               "date": "2026-12-07",
-              "cost": 0.0613
+              "cost": 494.91
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0032
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-15",
-          "cost": 7208.648,
-          "gross": 11242.2098,
+          "cost": 7222.3148,
+          "gross": 11263.1667,
           "activeDays": 7,
-          "costPerActiveDay": 1029.8069,
+          "costPerActiveDay": 1031.7593,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 6123.1479
+              "cost": 6133.2549
             },
             {
               "name": "Networking",
-              "cost": 753.7377
+              "cost": 756.9758
             },
             {
               "name": "Cloud Storage",
-              "cost": 226.6494
+              "cost": 226.8435
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 104.9351
+              "cost": 105.0627
             },
             {
               "name": "Artifact Registry",
@@ -15277,7 +15360,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 38.9841
+              "cost": 43.4833
             },
             {
               "date": "2026-11-01",
@@ -15421,36 +15504,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 15.92
+              "cost": 17.1794
             },
             {
               "date": "2026-12-07",
-              "cost": 0.0755
+              "cost": 7.9714
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0123
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-13",
-          "cost": 6988.4232,
-          "gross": 10896.4,
+          "cost": 7010.2142,
+          "gross": 10929.2201,
           "activeDays": 7,
-          "costPerActiveDay": 998.3462,
+          "costPerActiveDay": 1001.4592,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 5901.3844
+              "cost": 5916.3873
             },
             {
               "name": "Networking",
-              "cost": 735.4133
+              "cost": 741.8366
             },
             {
               "name": "Cloud Storage",
-              "cost": 241.2104
+              "cost": 241.4098
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 110.2394
+              "cost": 110.4048
             },
             {
               "name": "Artifact Registry",
@@ -16680,7 +16767,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 38.7482
+              "cost": 43.2373
             },
             {
               "date": "2026-11-01",
@@ -16824,36 +16911,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 10.3156
+              "cost": 10.4193
             },
             {
               "date": "2026-12-07",
-              "cost": 2.4555
+              "cost": 19.6425
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0112
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-24",
-          "cost": 6911.9057,
-          "gross": 11076.7139,
-          "activeDays": 9,
-          "costPerActiveDay": 767.9895,
+          "cost": 6927.6849,
+          "gross": 11101.6127,
+          "activeDays": 10,
+          "costPerActiveDay": 692.7685,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 5722.1016
+              "cost": 5733.4451
             },
             {
               "name": "Networking",
-              "cost": 815.7998
+              "cost": 819.9228
             },
             {
               "name": "Cloud Storage",
-              "cost": 258.6518
+              "cost": 258.8377
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 115.1806
+              "cost": 115.3074
             },
             {
               "name": "Artifact Registry",
@@ -18083,7 +18174,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 36.7763
+              "cost": 41.248
             },
             {
               "date": "2026-11-01",
@@ -18179,7 +18270,7 @@
             },
             {
               "date": "2026-11-24",
-              "cost": 16.0341
+              "cost": 16.034
             },
             {
               "date": "2026-11-25",
@@ -18227,36 +18318,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 14.7249
+              "cost": 14.8301
             },
             {
               "date": "2026-12-07",
-              "cost": 2.7634
+              "cost": 13.9619
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0039
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-23",
-          "cost": 6753.7589,
-          "gross": 10697.2586,
+          "cost": 6767.8249,
+          "gross": 10720.5529,
           "activeDays": 15,
-          "costPerActiveDay": 450.2506,
+          "costPerActiveDay": 451.1883,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 5521.0178
+              "cost": 5533.2038
             },
             {
               "name": "Networking",
-              "cost": 856.5173
+              "cost": 858.0915
             },
             {
               "name": "Cloud Storage",
-              "cost": 263.6734
+              "cost": 263.889
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 112.3947
+              "cost": 112.4849
             },
             {
               "name": "Artifact Registry",
@@ -19486,7 +19581,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 47.9558
+              "cost": 53.3747
             },
             {
               "date": "2026-11-01",
@@ -19630,36 +19725,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 12.1733
+              "cost": 12.28
             },
             {
               "date": "2026-12-07",
-              "cost": 3.9463
+              "cost": 12.483
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0037
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-16",
-          "cost": 6751.5848,
-          "gross": 10398.5461,
-          "activeDays": 296,
-          "costPerActiveDay": 22.8094,
+          "cost": 6765.7157,
+          "gross": 10419.0279,
+          "activeDays": 297,
+          "costPerActiveDay": 22.7802,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 5670.8361
+              "cost": 5679.9741
             },
             {
               "name": "Networking",
-              "cost": 729.7465
+              "cost": 734.401
             },
             {
               "name": "Cloud Storage",
-              "cost": 243.5577
+              "cost": 243.7863
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 107.2833
+              "cost": 107.3931
             },
             {
               "name": "Artifact Registry",
@@ -20889,7 +20988,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 31.6534
+              "cost": 34.3155
             },
             {
               "date": "2026-11-01",
@@ -21021,7 +21120,7 @@
             },
             {
               "date": "2026-12-03",
-              "cost": 11.4664
+              "cost": 11.4663
             },
             {
               "date": "2026-12-04",
@@ -21033,36 +21132,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 12.7604
+              "cost": 12.965
             },
             {
               "date": "2026-12-07",
-              "cost": 0.0731
+              "cost": 11.3322
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0052
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-07",
-          "cost": 6683.4068,
-          "gross": 10296.7387,
-          "activeDays": 255,
-          "costPerActiveDay": 26.2094,
+          "cost": 6696.5342,
+          "gross": 10318.5715,
+          "activeDays": 256,
+          "costPerActiveDay": 26.1583,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 5511.8971
+              "cost": 5521.55
             },
             {
               "name": "Networking",
-              "cost": 816.8243
+              "cost": 819.9546
             },
             {
               "name": "Cloud Storage",
-              "cost": 237.7031
+              "cost": 237.9401
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 116.8071
+              "cost": 116.9143
             },
             {
               "name": "Artifact Registry",
@@ -22292,7 +22395,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 17.1302
+              "cost": 18.8769
             },
             {
               "date": "2026-11-01",
@@ -22436,36 +22539,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 13.0862
+              "cost": 13.2178
             },
             {
               "date": "2026-12-07",
-              "cost": 0.0689
+              "cost": 11.3139
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0041
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-19",
-          "cost": 6469.4352,
-          "gross": 10420.7181,
+          "cost": 6488.3026,
+          "gross": 10449.5623,
           "activeDays": 7,
-          "costPerActiveDay": 924.205,
+          "costPerActiveDay": 926.9004,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 5316.0135
+              "cost": 5327.4632
             },
             {
               "name": "Networking",
-              "cost": 803.1608
+              "cost": 809.531
             },
             {
               "name": "Cloud Storage",
-              "cost": 233.9336
+              "cost": 234.8141
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 116.1604
+              "cost": 116.3274
             },
             {
               "name": "Artifact Registry",
@@ -23695,7 +23802,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 42.8314
+              "cost": 47.4613
             },
             {
               "date": "2026-11-01",
@@ -23763,7 +23870,7 @@
             },
             {
               "date": "2026-11-17",
-              "cost": 14.4477
+              "cost": 14.4478
             },
             {
               "date": "2026-11-18",
@@ -23839,36 +23946,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 7.952
+              "cost": 8.7564
             },
             {
               "date": "2026-12-07",
-              "cost": 4.2478
+              "cost": 17.6773
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0035
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-01",
-          "cost": 6469.3473,
-          "gross": 10002.6359,
-          "activeDays": 245,
-          "costPerActiveDay": 26.4055,
+          "cost": 6488.1331,
+          "gross": 10030.7033,
+          "activeDays": 246,
+          "costPerActiveDay": 26.3745,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 5259.1757
+              "cost": 5272.7805
             },
             {
               "name": "Networking",
-              "cost": 839.3169
+              "cost": 844.1584
             },
             {
               "name": "Cloud Storage",
-              "cost": 251.6194
+              "cost": 251.805
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 119.0712
+              "cost": 119.2251
             },
             {
               "name": "Artifact Registry",
@@ -25098,7 +25209,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 52.1105
+              "cost": 58.2742
             },
             {
               "date": "2026-11-01",
@@ -25242,36 +25353,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 14.3311
+              "cost": 14.4685
             },
             {
               "date": "2026-12-07",
-              "cost": 0.0721
+              "cost": 12.5503
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0065
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-18",
-          "cost": 6237.9883,
-          "gross": 9849.0148,
-          "activeDays": 293,
-          "costPerActiveDay": 21.2901,
+          "cost": 6251.105,
+          "gross": 9869.0915,
+          "activeDays": 294,
+          "costPerActiveDay": 21.2623,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 5100.6937
+              "cost": 5110.3093
             },
             {
               "name": "Networking",
-              "cost": 792.7279
+              "cost": 795.8791
             },
             {
               "name": "Cloud Storage",
-              "cost": 232.2705
+              "cost": 232.5001
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 112.1213
+              "cost": 112.2416
             },
             {
               "name": "Artifact Registry",
@@ -26501,7 +26616,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 17.0643
+              "cost": 18.4805
             },
             {
               "date": "2026-11-01",
@@ -26645,36 +26760,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 11.6061
+              "cost": 12.7646
             },
             {
               "date": "2026-12-07",
-              "cost": 0.075
+              "cost": 10.6119
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0051
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-06",
-          "cost": 6057.1061,
-          "gross": 9390.1043,
-          "activeDays": 277,
-          "costPerActiveDay": 21.8668,
+          "cost": 6074.8068,
+          "gross": 9415.6405,
+          "activeDays": 278,
+          "costPerActiveDay": 21.8518,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4904.6435
+              "cost": 4917.3185
             },
             {
               "name": "Networking",
-              "cost": 797.9823
+              "cost": 802.6097
             },
             {
               "name": "Cloud Storage",
-              "cost": 239.3517
+              "cost": 239.6103
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 114.9628
+              "cost": 115.1025
             },
             {
               "name": "Artifact Registry",
@@ -27904,7 +28023,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 37.8933
+              "cost": 42.3862
             },
             {
               "date": "2026-11-01",
@@ -28048,36 +28167,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 16.2757
+              "cost": 16.396
             },
             {
               "date": "2026-12-07",
-              "cost": 0.0691
+              "cost": 13.1391
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0175
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-08",
-          "cost": 6051.7299,
-          "gross": 9291.5246,
-          "activeDays": 296,
-          "costPerActiveDay": 20.445,
+          "cost": 6066.727,
+          "gross": 9313.0691,
+          "activeDays": 297,
+          "costPerActiveDay": 20.4267,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4826.2465
+              "cost": 4837.7058
             },
             {
               "name": "Networking",
-              "cost": 856.9601
+              "cost": 860.0933
             },
             {
               "name": "Cloud Storage",
-              "cost": 253.3652
+              "cost": 253.6321
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 114.9914
+              "cost": 115.1291
             },
             {
               "name": "Artifact Registry",
@@ -29307,7 +29430,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 13.4706
+              "cost": 13.9122
             },
             {
               "date": "2026-11-01",
@@ -29451,36 +29574,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 13.5602
+              "cost": 13.6974
             },
             {
               "date": "2026-12-07",
-              "cost": 0.0699
+              "cost": 14.4698
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0184
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-25",
-          "cost": 6048.4547,
-          "gross": 9451.0937,
-          "activeDays": 314,
-          "costPerActiveDay": 19.2626,
+          "cost": 6066.677,
+          "gross": 9478.3145,
+          "activeDays": 315,
+          "costPerActiveDay": 19.2593,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4883.1568
+              "cost": 4894.7397
             },
             {
               "name": "Networking",
-              "cost": 790.6584
+              "cost": 796.9588
             },
             {
               "name": "Cloud Storage",
-              "cost": 254.121
+              "cost": 254.2869
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 120.3535
+              "cost": 120.5266
             },
             {
               "name": "Artifact Registry",
@@ -30710,7 +30837,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 41.3482
+              "cost": 45.885
             },
             {
               "date": "2026-11-01",
@@ -30854,1439 +30981,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 10.6473
+              "cost": 10.7477
             },
             {
               "date": "2026-12-07",
-              "cost": 4.1521
-            }
-          ]
-        },
-        {
-          "name": "k8s-infra-e2e-boskos-scale-21",
-          "cost": 6034.0518,
-          "gross": 9374.699,
-          "activeDays": 308,
-          "costPerActiveDay": 19.5911,
-          "breakdown": [
-            {
-              "name": "Compute Engine",
-              "cost": 4884.131
-            },
-            {
-              "name": "Networking",
-              "cost": 788.2901
-            },
-            {
-              "name": "Cloud Storage",
-              "cost": 245.9516
-            },
-            {
-              "name": "Cloud Monitoring",
-              "cost": 115.5133
-            },
-            {
-              "name": "Artifact Registry",
-              "cost": 0.1408
-            },
-            {
-              "name": "Cloud Logging",
-              "cost": 0.025
-            }
-          ],
-          "daily": [
-            {
-              "date": "2025-12-31",
-              "cost": 5.6889
-            },
-            {
-              "date": "2026-01-01",
-              "cost": 12.0328
-            },
-            {
-              "date": "2026-01-02",
-              "cost": 24.1089
-            },
-            {
-              "date": "2026-01-03",
-              "cost": 16.5193
-            },
-            {
-              "date": "2026-01-04",
-              "cost": 27.3608
-            },
-            {
-              "date": "2026-01-05",
-              "cost": 27.6573
-            },
-            {
-              "date": "2026-01-06",
-              "cost": 22.1039
-            },
-            {
-              "date": "2026-01-07",
-              "cost": 19.4704
-            },
-            {
-              "date": "2026-01-08",
-              "cost": 16.7259
-            },
-            {
-              "date": "2026-01-09",
-              "cost": 20.3963
-            },
-            {
-              "date": "2026-01-10",
-              "cost": 18.0332
-            },
-            {
-              "date": "2026-01-11",
-              "cost": 18.7701
-            },
-            {
-              "date": "2026-01-12",
-              "cost": 19.9501
-            },
-            {
-              "date": "2026-01-13",
-              "cost": 18.5702
-            },
-            {
-              "date": "2026-01-14",
-              "cost": 18.0077
-            },
-            {
-              "date": "2026-01-15",
-              "cost": 28.0416
-            },
-            {
-              "date": "2026-01-16",
-              "cost": 20.2698
-            },
-            {
-              "date": "2026-01-17",
-              "cost": 37.4962
-            },
-            {
-              "date": "2026-01-18",
-              "cost": 15.0239
-            },
-            {
-              "date": "2026-01-19",
-              "cost": 27.6863
-            },
-            {
-              "date": "2026-01-20",
-              "cost": 16.3586
-            },
-            {
-              "date": "2026-01-21",
-              "cost": 16.1953
-            },
-            {
-              "date": "2026-01-22",
-              "cost": 15.8673
-            },
-            {
-              "date": "2026-01-23",
-              "cost": 25.3397
-            },
-            {
-              "date": "2026-01-24",
-              "cost": 18.859
-            },
-            {
-              "date": "2026-01-25",
-              "cost": 18.0647
-            },
-            {
-              "date": "2026-01-26",
-              "cost": 16.8063
-            },
-            {
-              "date": "2026-01-27",
-              "cost": 22.3739
-            },
-            {
-              "date": "2026-01-28",
-              "cost": 18.7491
-            },
-            {
-              "date": "2026-01-29",
-              "cost": 13.1051
-            },
-            {
-              "date": "2026-01-30",
-              "cost": 175.6152
-            },
-            {
-              "date": "2026-01-31",
-              "cost": 13.7702
-            },
-            {
-              "date": "2026-02-01",
-              "cost": 16.8904
-            },
-            {
-              "date": "2026-02-02",
-              "cost": 25.0189
-            },
-            {
-              "date": "2026-02-03",
-              "cost": 9.4848
-            },
-            {
-              "date": "2026-02-04",
-              "cost": 12.7711
-            },
-            {
-              "date": "2026-02-05",
-              "cost": 10.9829
-            },
-            {
-              "date": "2026-02-06",
-              "cost": 11.3634
-            },
-            {
-              "date": "2026-02-07",
-              "cost": 10.2494
-            },
-            {
-              "date": "2026-02-08",
-              "cost": 17.0325
-            },
-            {
-              "date": "2026-02-09",
-              "cost": 11.1599
-            },
-            {
-              "date": "2026-02-10",
-              "cost": 13.1607
-            },
-            {
-              "date": "2026-02-11",
-              "cost": 15.9043
-            },
-            {
-              "date": "2026-02-12",
-              "cost": 19.0417
-            },
-            {
-              "date": "2026-02-13",
-              "cost": 9.6423
-            },
-            {
-              "date": "2026-02-14",
-              "cost": 40.7447
-            },
-            {
-              "date": "2026-02-15",
-              "cost": 13.2091
-            },
-            {
-              "date": "2026-02-16",
-              "cost": 11.5756
-            },
-            {
-              "date": "2026-02-17",
-              "cost": 12.8535
-            },
-            {
-              "date": "2026-02-18",
-              "cost": 16.1481
-            },
-            {
-              "date": "2026-02-19",
-              "cost": 14.3387
-            },
-            {
-              "date": "2026-02-20",
-              "cost": 15.2437
-            },
-            {
-              "date": "2026-02-21",
-              "cost": 14.1299
-            },
-            {
-              "date": "2026-02-22",
-              "cost": 13.5861
-            },
-            {
-              "date": "2026-02-23",
-              "cost": 14.6581
-            },
-            {
-              "date": "2026-02-24",
-              "cost": 14.4834
-            },
-            {
-              "date": "2026-02-25",
-              "cost": 11.1537
-            },
-            {
-              "date": "2026-02-26",
-              "cost": 14.8378
-            },
-            {
-              "date": "2026-02-27",
-              "cost": 8.8055
-            },
-            {
-              "date": "2026-02-28",
-              "cost": 15.2489
-            },
-            {
-              "date": "2026-03-01",
-              "cost": 9.9018
-            },
-            {
-              "date": "2026-03-02",
-              "cost": 14.9971
-            },
-            {
-              "date": "2026-03-03",
-              "cost": 15.4527
-            },
-            {
-              "date": "2026-03-04",
-              "cost": 14.1744
-            },
-            {
-              "date": "2026-03-05",
-              "cost": 9.8816
-            },
-            {
-              "date": "2026-03-06",
-              "cost": 12.5362
-            },
-            {
-              "date": "2026-03-07",
-              "cost": 11.9835
-            },
-            {
-              "date": "2026-03-08",
-              "cost": 14.7005
-            },
-            {
-              "date": "2026-03-09",
-              "cost": 11.5853
-            },
-            {
-              "date": "2026-03-10",
-              "cost": 14.426
-            },
-            {
-              "date": "2026-03-11",
-              "cost": 7.3852
-            },
-            {
-              "date": "2026-03-12",
-              "cost": 10.4296
-            },
-            {
-              "date": "2026-03-13",
-              "cost": 14.0223
-            },
-            {
-              "date": "2026-03-14",
-              "cost": 15.0704
-            },
-            {
-              "date": "2026-03-15",
-              "cost": 9.5194
-            },
-            {
-              "date": "2026-03-16",
-              "cost": 17.7629
-            },
-            {
-              "date": "2026-03-17",
-              "cost": 15.4834
-            },
-            {
-              "date": "2026-03-18",
-              "cost": 40.6153
-            },
-            {
-              "date": "2026-03-19",
-              "cost": 15.0531
-            },
-            {
-              "date": "2026-03-20",
-              "cost": 14.697
-            },
-            {
-              "date": "2026-03-21",
-              "cost": 13.5348
-            },
-            {
-              "date": "2026-03-22",
-              "cost": 13.7239
-            },
-            {
-              "date": "2026-03-23",
-              "cost": 9.2755
-            },
-            {
-              "date": "2026-03-24",
-              "cost": 12.3666
-            },
-            {
-              "date": "2026-03-25",
-              "cost": 15.545
-            },
-            {
-              "date": "2026-03-26",
-              "cost": 14.175
-            },
-            {
-              "date": "2026-03-27",
-              "cost": 14.4971
-            },
-            {
-              "date": "2026-03-28",
-              "cost": 11.3142
-            },
-            {
-              "date": "2026-03-29",
-              "cost": 10.0145
-            },
-            {
-              "date": "2026-03-30",
-              "cost": 13.5408
-            },
-            {
-              "date": "2026-03-31",
-              "cost": 13.6363
-            },
-            {
-              "date": "2026-04-01",
-              "cost": 11.0543
-            },
-            {
-              "date": "2026-04-02",
-              "cost": 12.4921
-            },
-            {
-              "date": "2026-04-03",
-              "cost": 11.8112
-            },
-            {
-              "date": "2026-04-04",
-              "cost": 12.6479
-            },
-            {
-              "date": "2026-04-05",
-              "cost": 12.949
-            },
-            {
-              "date": "2026-04-06",
-              "cost": 8.7377
-            },
-            {
-              "date": "2026-04-07",
-              "cost": 9.6708
-            },
-            {
-              "date": "2026-04-08",
-              "cost": 14.6026
-            },
-            {
-              "date": "2026-04-09",
-              "cost": 19.9648
-            },
-            {
-              "date": "2026-04-10",
-              "cost": 12.7417
-            },
-            {
-              "date": "2026-04-11",
-              "cost": 10.7669
-            },
-            {
-              "date": "2026-04-12",
-              "cost": 8.0536
-            },
-            {
-              "date": "2026-04-13",
-              "cost": 12.8561
-            },
-            {
-              "date": "2026-04-14",
-              "cost": 16.7522
-            },
-            {
-              "date": "2026-04-15",
-              "cost": 11.5632
-            },
-            {
-              "date": "2026-04-16",
-              "cost": 16.9022
-            },
-            {
-              "date": "2026-04-17",
-              "cost": 13.9459
-            },
-            {
-              "date": "2026-04-18",
-              "cost": 23.257
-            },
-            {
-              "date": "2026-04-19",
-              "cost": 19.1577
-            },
-            {
-              "date": "2026-04-20",
-              "cost": 21.9387
-            },
-            {
-              "date": "2026-04-21",
-              "cost": 12.203
-            },
-            {
-              "date": "2026-04-22",
-              "cost": 15.8475
-            },
-            {
-              "date": "2026-04-23",
-              "cost": 12.3431
-            },
-            {
-              "date": "2026-04-24",
-              "cost": 15.3584
-            },
-            {
-              "date": "2026-04-25",
-              "cost": 10.5086
-            },
-            {
-              "date": "2026-04-26",
-              "cost": 12.971
-            },
-            {
-              "date": "2026-04-27",
-              "cost": 12.6188
-            },
-            {
-              "date": "2026-04-28",
-              "cost": 15.6366
-            },
-            {
-              "date": "2026-04-29",
-              "cost": 13.0802
-            },
-            {
-              "date": "2026-04-30",
-              "cost": 15.4217
-            },
-            {
-              "date": "2026-05-01",
-              "cost": 38.7447
-            },
-            {
-              "date": "2026-05-02",
-              "cost": 12.9345
-            },
-            {
-              "date": "2026-05-03",
-              "cost": 11.4682
-            },
-            {
-              "date": "2026-05-04",
-              "cost": 9.9184
-            },
-            {
-              "date": "2026-05-05",
-              "cost": 12.6625
-            },
-            {
-              "date": "2026-05-06",
-              "cost": 20.5001
-            },
-            {
-              "date": "2026-05-07",
-              "cost": 10.3396
-            },
-            {
-              "date": "2026-05-08",
-              "cost": 18.0108
-            },
-            {
-              "date": "2026-05-09",
-              "cost": 8.4659
-            },
-            {
-              "date": "2026-05-10",
-              "cost": 176.2006
-            },
-            {
-              "date": "2026-05-11",
-              "cost": 9.0347
-            },
-            {
-              "date": "2026-05-12",
-              "cost": 181.4718
-            },
-            {
-              "date": "2026-05-13",
-              "cost": 8.4999
-            },
-            {
-              "date": "2026-05-14",
-              "cost": 11.9534
-            },
-            {
-              "date": "2026-05-15",
-              "cost": 13.8761
-            },
-            {
-              "date": "2026-05-16",
-              "cost": 7.7883
-            },
-            {
-              "date": "2026-05-17",
-              "cost": 14.3834
-            },
-            {
-              "date": "2026-05-18",
-              "cost": 35.2908
-            },
-            {
-              "date": "2026-05-19",
-              "cost": 25.4213
-            },
-            {
-              "date": "2026-05-20",
-              "cost": 10.2376
-            },
-            {
-              "date": "2026-05-21",
-              "cost": 17.1038
-            },
-            {
-              "date": "2026-05-22",
-              "cost": 11.4439
-            },
-            {
-              "date": "2026-05-23",
-              "cost": 11.7717
-            },
-            {
-              "date": "2026-05-24",
-              "cost": 10.824
-            },
-            {
-              "date": "2026-05-25",
-              "cost": 15.0449
-            },
-            {
-              "date": "2026-05-26",
-              "cost": 9.9703
-            },
-            {
-              "date": "2026-05-27",
-              "cost": 8.1468
-            },
-            {
-              "date": "2026-05-28",
-              "cost": 12.7906
-            },
-            {
-              "date": "2026-05-29",
-              "cost": 20.4632
-            },
-            {
-              "date": "2026-05-30",
-              "cost": 13.678
-            },
-            {
-              "date": "2026-05-31",
-              "cost": 13.3267
-            },
-            {
-              "date": "2026-06-01",
-              "cost": 9.8817
-            },
-            {
-              "date": "2026-06-02",
-              "cost": 11.2002
-            },
-            {
-              "date": "2026-06-03",
-              "cost": 18.6094
-            },
-            {
-              "date": "2026-06-04",
-              "cost": 11.2845
-            },
-            {
-              "date": "2026-06-05",
-              "cost": 14.7675
-            },
-            {
-              "date": "2026-06-06",
-              "cost": 9.6081
-            },
-            {
-              "date": "2026-06-07",
-              "cost": 17.7503
-            },
-            {
-              "date": "2026-06-08",
-              "cost": 14.7543
-            },
-            {
-              "date": "2026-06-09",
-              "cost": 9.7204
-            },
-            {
-              "date": "2026-06-10",
-              "cost": 160.9999
-            },
-            {
-              "date": "2026-06-11",
-              "cost": 12.3673
-            },
-            {
-              "date": "2026-06-12",
-              "cost": 13.176
-            },
-            {
-              "date": "2026-06-13",
-              "cost": 12.359
-            },
-            {
-              "date": "2026-06-14",
-              "cost": 13.8819
-            },
-            {
-              "date": "2026-06-15",
-              "cost": 15.9276
-            },
-            {
-              "date": "2026-06-16",
-              "cost": 14.3608
-            },
-            {
-              "date": "2026-06-17",
-              "cost": 14.2511
-            },
-            {
-              "date": "2026-06-18",
-              "cost": 10.6113
-            },
-            {
-              "date": "2026-06-19",
-              "cost": 14.0782
-            },
-            {
-              "date": "2026-06-20",
-              "cost": 15.2211
-            },
-            {
-              "date": "2026-06-21",
-              "cost": 15.9583
-            },
-            {
-              "date": "2026-06-22",
-              "cost": 13.5121
-            },
-            {
-              "date": "2026-06-23",
-              "cost": 16.6639
-            },
-            {
-              "date": "2026-06-24",
-              "cost": 13.3312
-            },
-            {
-              "date": "2026-06-25",
-              "cost": 15.3965
-            },
-            {
-              "date": "2026-06-26",
-              "cost": 40.682
-            },
-            {
-              "date": "2026-06-27",
-              "cost": 10.2344
-            },
-            {
-              "date": "2026-06-28",
-              "cost": 13.4245
-            },
-            {
-              "date": "2026-06-29",
-              "cost": 15.9356
-            },
-            {
-              "date": "2026-06-30",
-              "cost": 124.3233
-            },
-            {
-              "date": "2026-07-01",
-              "cost": 12.1414
-            },
-            {
-              "date": "2026-07-02",
-              "cost": 18.3185
-            },
-            {
-              "date": "2026-07-03",
-              "cost": 17.6929
-            },
-            {
-              "date": "2026-07-04",
-              "cost": 10.2865
-            },
-            {
-              "date": "2026-07-05",
-              "cost": 13.0139
-            },
-            {
-              "date": "2026-07-06",
-              "cost": 9.3407
-            },
-            {
-              "date": "2026-07-07",
-              "cost": 10.0914
-            },
-            {
-              "date": "2026-07-08",
-              "cost": 15.9249
-            },
-            {
-              "date": "2026-07-09",
-              "cost": 16.2253
-            },
-            {
-              "date": "2026-07-10",
-              "cost": 12.4883
-            },
-            {
-              "date": "2026-07-11",
-              "cost": 16.4526
-            },
-            {
-              "date": "2026-07-12",
-              "cost": 13.1221
-            },
-            {
-              "date": "2026-07-13",
-              "cost": 15.6405
-            },
-            {
-              "date": "2026-07-14",
-              "cost": 14.0138
-            },
-            {
-              "date": "2026-07-15",
-              "cost": 11.381
-            },
-            {
-              "date": "2026-07-16",
-              "cost": 12.9625
-            },
-            {
-              "date": "2026-07-17",
-              "cost": 13.3765
-            },
-            {
-              "date": "2026-07-18",
-              "cost": 16.2536
-            },
-            {
-              "date": "2026-07-19",
-              "cost": 13.4627
-            },
-            {
-              "date": "2026-07-20",
-              "cost": 12.545
-            },
-            {
-              "date": "2026-07-21",
-              "cost": 13.7124
-            },
-            {
-              "date": "2026-07-22",
-              "cost": 10.7819
-            },
-            {
-              "date": "2026-07-23",
-              "cost": 14.5246
-            },
-            {
-              "date": "2026-07-24",
-              "cost": 8.4608
-            },
-            {
-              "date": "2026-07-25",
-              "cost": 17.3694
-            },
-            {
-              "date": "2026-07-26",
-              "cost": 33.7796
-            },
-            {
-              "date": "2026-07-27",
-              "cost": 15.8297
-            },
-            {
-              "date": "2026-07-28",
-              "cost": 44.8895
-            },
-            {
-              "date": "2026-07-29",
-              "cost": 7.6862
-            },
-            {
-              "date": "2026-07-30",
-              "cost": 8.9618
-            },
-            {
-              "date": "2026-07-31",
-              "cost": 79.6374
-            },
-            {
-              "date": "2026-08-01",
-              "cost": 5.9318
-            },
-            {
-              "date": "2026-08-02",
-              "cost": 10.6526
-            },
-            {
-              "date": "2026-08-03",
-              "cost": 10.8898
-            },
-            {
-              "date": "2026-08-04",
-              "cost": 11.6517
-            },
-            {
-              "date": "2026-08-05",
-              "cost": 8.1829
-            },
-            {
-              "date": "2026-08-06",
-              "cost": 10.7286
-            },
-            {
-              "date": "2026-08-07",
-              "cost": 10.8055
-            },
-            {
-              "date": "2026-08-08",
-              "cost": 6.6844
-            },
-            {
-              "date": "2026-08-09",
-              "cost": 9.443
-            },
-            {
-              "date": "2026-08-10",
-              "cost": 8.6547
-            },
-            {
-              "date": "2026-08-11",
-              "cost": 10.9764
-            },
-            {
-              "date": "2026-08-12",
-              "cost": 10.4252
-            },
-            {
-              "date": "2026-08-13",
-              "cost": 9.6317
-            },
-            {
-              "date": "2026-08-14",
-              "cost": 6.8582
-            },
-            {
-              "date": "2026-08-15",
-              "cost": 8.1179
-            },
-            {
-              "date": "2026-08-16",
-              "cost": 10.1482
-            },
-            {
-              "date": "2026-08-17",
-              "cost": 7.736
-            },
-            {
-              "date": "2026-08-18",
-              "cost": 10.1999
-            },
-            {
-              "date": "2026-08-19",
-              "cost": 10.2545
-            },
-            {
-              "date": "2026-08-20",
-              "cost": 45.1233
-            },
-            {
-              "date": "2026-08-21",
-              "cost": 6.2698
-            },
-            {
-              "date": "2026-08-22",
-              "cost": 8.8735
-            },
-            {
-              "date": "2026-08-23",
-              "cost": 9.7194
-            },
-            {
-              "date": "2026-08-24",
-              "cost": 13.8634
-            },
-            {
-              "date": "2026-08-25",
-              "cost": 7.3565
-            },
-            {
-              "date": "2026-08-26",
-              "cost": 9.4553
-            },
-            {
-              "date": "2026-08-27",
-              "cost": 12.7967
-            },
-            {
-              "date": "2026-08-28",
-              "cost": 5.6515
-            },
-            {
-              "date": "2026-08-29",
-              "cost": 9.4641
-            },
-            {
-              "date": "2026-08-30",
-              "cost": 7.8182
-            },
-            {
-              "date": "2026-08-31",
-              "cost": 117.5932
-            },
-            {
-              "date": "2026-09-01",
-              "cost": 12.2546
-            },
-            {
-              "date": "2026-09-02",
-              "cost": 8.8888
-            },
-            {
-              "date": "2026-09-03",
-              "cost": 10.5142
-            },
-            {
-              "date": "2026-09-04",
-              "cost": 9.6632
-            },
-            {
-              "date": "2026-09-05",
-              "cost": 10.4834
-            },
-            {
-              "date": "2026-09-06",
-              "cost": 10.7187
-            },
-            {
-              "date": "2026-09-07",
-              "cost": 13.6166
-            },
-            {
-              "date": "2026-09-08",
-              "cost": 15.3359
-            },
-            {
-              "date": "2026-09-09",
-              "cost": 9.7667
-            },
-            {
-              "date": "2026-09-10",
-              "cost": 12.0283
-            },
-            {
-              "date": "2026-09-11",
-              "cost": 14.5047
-            },
-            {
-              "date": "2026-09-12",
-              "cost": 14.9736
-            },
-            {
-              "date": "2026-09-13",
-              "cost": 50.6194
-            },
-            {
-              "date": "2026-09-14",
-              "cost": 13.0048
-            },
-            {
-              "date": "2026-09-15",
-              "cost": 10.5414
-            },
-            {
-              "date": "2026-09-16",
-              "cost": 10.9523
-            },
-            {
-              "date": "2026-09-17",
-              "cost": 14.5646
-            },
-            {
-              "date": "2026-09-18",
-              "cost": 29.2921
-            },
-            {
-              "date": "2026-09-19",
-              "cost": 10.0123
-            },
-            {
-              "date": "2026-09-20",
-              "cost": 11.9638
-            },
-            {
-              "date": "2026-09-21",
-              "cost": 8.7954
-            },
-            {
-              "date": "2026-09-22",
-              "cost": 35.9964
-            },
-            {
-              "date": "2026-09-23",
-              "cost": 11.2807
-            },
-            {
-              "date": "2026-09-24",
-              "cost": 43.5082
-            },
-            {
-              "date": "2026-09-25",
-              "cost": 11.0558
-            },
-            {
-              "date": "2026-09-26",
-              "cost": 12.3672
-            },
-            {
-              "date": "2026-09-27",
-              "cost": 10.2595
-            },
-            {
-              "date": "2026-09-28",
-              "cost": 11.603
-            },
-            {
-              "date": "2026-09-29",
-              "cost": 12.8992
-            },
-            {
-              "date": "2026-09-30",
-              "cost": 114.5021
-            },
-            {
-              "date": "2026-10-01",
-              "cost": 17.1281
-            },
-            {
-              "date": "2026-10-02",
-              "cost": 13.6278
-            },
-            {
-              "date": "2026-10-03",
-              "cost": 13.3868
-            },
-            {
-              "date": "2026-10-04",
-              "cost": 14.9811
-            },
-            {
-              "date": "2026-10-05",
-              "cost": 22.5155
-            },
-            {
-              "date": "2026-10-06",
-              "cost": 13.3798
-            },
-            {
-              "date": "2026-10-07",
-              "cost": 19.025
-            },
-            {
-              "date": "2026-10-08",
-              "cost": 23.9205
-            },
-            {
-              "date": "2026-10-09",
-              "cost": 21.479
-            },
-            {
-              "date": "2026-10-10",
-              "cost": 14.049
-            },
-            {
-              "date": "2026-10-11",
-              "cost": 17.8557
-            },
-            {
-              "date": "2026-10-12",
-              "cost": 14.6289
-            },
-            {
-              "date": "2026-10-13",
-              "cost": 21.2351
-            },
-            {
-              "date": "2026-10-14",
-              "cost": 12.1426
-            },
-            {
-              "date": "2026-10-15",
-              "cost": 20.5799
-            },
-            {
-              "date": "2026-10-16",
-              "cost": 16.884
-            },
-            {
-              "date": "2026-10-17",
-              "cost": 15.1658
-            },
-            {
-              "date": "2026-10-18",
-              "cost": 15.2185
-            },
-            {
-              "date": "2026-10-19",
-              "cost": 5.5661
-            },
-            {
-              "date": "2026-10-20",
-              "cost": 15.1188
-            },
-            {
-              "date": "2026-10-21",
-              "cost": 14.3746
-            },
-            {
-              "date": "2026-10-22",
-              "cost": 17.2287
-            },
-            {
-              "date": "2026-10-23",
-              "cost": 8.4614
-            },
-            {
-              "date": "2026-10-24",
-              "cost": 16.9763
-            },
-            {
-              "date": "2026-10-25",
-              "cost": 10.7115
-            },
-            {
-              "date": "2026-10-26",
-              "cost": 21.3849
-            },
-            {
-              "date": "2026-10-27",
-              "cost": 12.4046
-            },
-            {
-              "date": "2026-10-28",
-              "cost": 16.5005
-            },
-            {
-              "date": "2026-10-29",
-              "cost": 9.3134
-            },
-            {
-              "date": "2026-10-30",
-              "cost": 12.024
-            },
-            {
-              "date": "2026-10-31",
-              "cost": 47.0658
-            },
-            {
-              "date": "2026-11-01",
-              "cost": 13.4549
-            },
-            {
-              "date": "2026-11-02",
-              "cost": 19.6466
-            },
-            {
-              "date": "2026-11-03",
-              "cost": 10.5138
-            },
-            {
-              "date": "2026-11-04",
-              "cost": 14.4173
-            },
-            {
-              "date": "2026-11-05",
-              "cost": 15.8958
-            },
-            {
-              "date": "2026-11-06",
-              "cost": 5.9027
-            },
-            {
-              "date": "2026-11-07",
-              "cost": 12.1037
-            },
-            {
-              "date": "2026-11-08",
-              "cost": 14.1963
-            },
-            {
-              "date": "2026-11-09",
-              "cost": 9.8679
-            },
-            {
-              "date": "2026-11-10",
-              "cost": 13.8547
-            },
-            {
-              "date": "2026-11-11",
-              "cost": 14.2233
-            },
-            {
-              "date": "2026-11-12",
-              "cost": 11.8953
-            },
-            {
-              "date": "2026-11-13",
-              "cost": 8.1835
-            },
-            {
-              "date": "2026-11-14",
-              "cost": 13.2918
-            },
-            {
-              "date": "2026-11-15",
-              "cost": 15.7863
-            },
-            {
-              "date": "2026-11-16",
-              "cost": 16.4733
-            },
-            {
-              "date": "2026-11-17",
-              "cost": 8.9719
-            },
-            {
-              "date": "2026-11-18",
-              "cost": 11.2359
-            },
-            {
-              "date": "2026-11-19",
-              "cost": 15.39
-            },
-            {
-              "date": "2026-11-20",
-              "cost": 10.8963
-            },
-            {
-              "date": "2026-11-21",
-              "cost": 12.6602
-            },
-            {
-              "date": "2026-11-22",
-              "cost": 15.4259
-            },
-            {
-              "date": "2026-11-23",
-              "cost": 13.4653
-            },
-            {
-              "date": "2026-11-24",
-              "cost": 10.5281
-            },
-            {
-              "date": "2026-11-25",
-              "cost": 18.345
-            },
-            {
-              "date": "2026-11-26",
-              "cost": 12.6173
-            },
-            {
-              "date": "2026-11-27",
-              "cost": 10.0251
-            },
-            {
-              "date": "2026-11-28",
-              "cost": 15.3365
-            },
-            {
-              "date": "2026-11-29",
-              "cost": 10.9937
-            },
-            {
-              "date": "2026-11-30",
-              "cost": 17.2667
-            },
-            {
-              "date": "2026-12-01",
-              "cost": 14.2718
-            },
-            {
-              "date": "2026-12-02",
-              "cost": 13.9453
-            },
-            {
-              "date": "2026-12-03",
-              "cost": 15.3044
-            },
-            {
-              "date": "2026-12-04",
-              "cost": 5.9502
-            },
-            {
-              "date": "2026-12-05",
-              "cost": 12.5919
-            },
-            {
-              "date": "2026-12-06",
-              "cost": 10.8869
+              "cost": 17.7267
             },
             {
-              "date": "2026-12-07",
-              "cost": 1.6784
+              "date": "2026-12-08",
+              "cost": 0.0105
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-09",
-          "cost": 6032.6666,
-          "gross": 9249.8108,
-          "activeDays": 306,
-          "costPerActiveDay": 19.7146,
+          "cost": 6050.2333,
+          "gross": 9277.0989,
+          "activeDays": 307,
+          "costPerActiveDay": 19.7076,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4934.5041
+              "cost": 4946.3028
             },
             {
               "name": "Networking",
-              "cost": 753.6105
+              "cost": 758.4151
             },
             {
               "name": "Cloud Storage",
-              "cost": 232.9884
+              "cost": 233.8071
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 111.3918
+              "cost": 111.5365
             },
             {
               "name": "Artifact Registry",
@@ -33516,7 +32244,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 40.9875
+              "cost": 45.5064
             },
             {
               "date": "2026-11-01",
@@ -33660,36 +32388,1447 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 11.3344
+              "cost": 12.0808
             },
             {
               "date": "2026-12-07",
-              "cost": 4.0602
+              "cost": 16.3572
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0044
+            }
+          ]
+        },
+        {
+          "name": "k8s-infra-e2e-boskos-scale-21",
+          "cost": 6047.1587,
+          "gross": 9394.5429,
+          "activeDays": 309,
+          "costPerActiveDay": 19.5701,
+          "breakdown": [
+            {
+              "name": "Compute Engine",
+              "cost": 4893.1267
+            },
+            {
+              "name": "Networking",
+              "cost": 791.4196
+            },
+            {
+              "name": "Cloud Storage",
+              "cost": 246.8208
+            },
+            {
+              "name": "Cloud Monitoring",
+              "cost": 115.6258
+            },
+            {
+              "name": "Artifact Registry",
+              "cost": 0.1408
+            },
+            {
+              "name": "Cloud Logging",
+              "cost": 0.025
+            }
+          ],
+          "daily": [
+            {
+              "date": "2025-12-31",
+              "cost": 5.6889
+            },
+            {
+              "date": "2026-01-01",
+              "cost": 12.0328
+            },
+            {
+              "date": "2026-01-02",
+              "cost": 24.1089
+            },
+            {
+              "date": "2026-01-03",
+              "cost": 16.5193
+            },
+            {
+              "date": "2026-01-04",
+              "cost": 27.3608
+            },
+            {
+              "date": "2026-01-05",
+              "cost": 27.6573
+            },
+            {
+              "date": "2026-01-06",
+              "cost": 22.1039
+            },
+            {
+              "date": "2026-01-07",
+              "cost": 19.4704
+            },
+            {
+              "date": "2026-01-08",
+              "cost": 16.7259
+            },
+            {
+              "date": "2026-01-09",
+              "cost": 20.3963
+            },
+            {
+              "date": "2026-01-10",
+              "cost": 18.0332
+            },
+            {
+              "date": "2026-01-11",
+              "cost": 18.7701
+            },
+            {
+              "date": "2026-01-12",
+              "cost": 19.9501
+            },
+            {
+              "date": "2026-01-13",
+              "cost": 18.5702
+            },
+            {
+              "date": "2026-01-14",
+              "cost": 18.0077
+            },
+            {
+              "date": "2026-01-15",
+              "cost": 28.0416
+            },
+            {
+              "date": "2026-01-16",
+              "cost": 20.2698
+            },
+            {
+              "date": "2026-01-17",
+              "cost": 37.4962
+            },
+            {
+              "date": "2026-01-18",
+              "cost": 15.0239
+            },
+            {
+              "date": "2026-01-19",
+              "cost": 27.6863
+            },
+            {
+              "date": "2026-01-20",
+              "cost": 16.3586
+            },
+            {
+              "date": "2026-01-21",
+              "cost": 16.1953
+            },
+            {
+              "date": "2026-01-22",
+              "cost": 15.8673
+            },
+            {
+              "date": "2026-01-23",
+              "cost": 25.3397
+            },
+            {
+              "date": "2026-01-24",
+              "cost": 18.859
+            },
+            {
+              "date": "2026-01-25",
+              "cost": 18.0647
+            },
+            {
+              "date": "2026-01-26",
+              "cost": 16.8063
+            },
+            {
+              "date": "2026-01-27",
+              "cost": 22.3739
+            },
+            {
+              "date": "2026-01-28",
+              "cost": 18.7491
+            },
+            {
+              "date": "2026-01-29",
+              "cost": 13.1051
+            },
+            {
+              "date": "2026-01-30",
+              "cost": 175.6152
+            },
+            {
+              "date": "2026-01-31",
+              "cost": 13.7702
+            },
+            {
+              "date": "2026-02-01",
+              "cost": 16.8904
+            },
+            {
+              "date": "2026-02-02",
+              "cost": 25.0189
+            },
+            {
+              "date": "2026-02-03",
+              "cost": 9.4848
+            },
+            {
+              "date": "2026-02-04",
+              "cost": 12.7711
+            },
+            {
+              "date": "2026-02-05",
+              "cost": 10.9829
+            },
+            {
+              "date": "2026-02-06",
+              "cost": 11.3634
+            },
+            {
+              "date": "2026-02-07",
+              "cost": 10.2494
+            },
+            {
+              "date": "2026-02-08",
+              "cost": 17.0325
+            },
+            {
+              "date": "2026-02-09",
+              "cost": 11.1599
+            },
+            {
+              "date": "2026-02-10",
+              "cost": 13.1607
+            },
+            {
+              "date": "2026-02-11",
+              "cost": 15.9043
+            },
+            {
+              "date": "2026-02-12",
+              "cost": 19.0417
+            },
+            {
+              "date": "2026-02-13",
+              "cost": 9.6423
+            },
+            {
+              "date": "2026-02-14",
+              "cost": 40.7447
+            },
+            {
+              "date": "2026-02-15",
+              "cost": 13.2091
+            },
+            {
+              "date": "2026-02-16",
+              "cost": 11.5756
+            },
+            {
+              "date": "2026-02-17",
+              "cost": 12.8535
+            },
+            {
+              "date": "2026-02-18",
+              "cost": 16.1481
+            },
+            {
+              "date": "2026-02-19",
+              "cost": 14.3387
+            },
+            {
+              "date": "2026-02-20",
+              "cost": 15.2437
+            },
+            {
+              "date": "2026-02-21",
+              "cost": 14.1299
+            },
+            {
+              "date": "2026-02-22",
+              "cost": 13.5861
+            },
+            {
+              "date": "2026-02-23",
+              "cost": 14.6581
+            },
+            {
+              "date": "2026-02-24",
+              "cost": 14.4834
+            },
+            {
+              "date": "2026-02-25",
+              "cost": 11.1537
+            },
+            {
+              "date": "2026-02-26",
+              "cost": 14.8378
+            },
+            {
+              "date": "2026-02-27",
+              "cost": 8.8055
+            },
+            {
+              "date": "2026-02-28",
+              "cost": 15.2489
+            },
+            {
+              "date": "2026-03-01",
+              "cost": 9.9018
+            },
+            {
+              "date": "2026-03-02",
+              "cost": 14.9971
+            },
+            {
+              "date": "2026-03-03",
+              "cost": 15.4527
+            },
+            {
+              "date": "2026-03-04",
+              "cost": 14.1744
+            },
+            {
+              "date": "2026-03-05",
+              "cost": 9.8816
+            },
+            {
+              "date": "2026-03-06",
+              "cost": 12.5362
+            },
+            {
+              "date": "2026-03-07",
+              "cost": 11.9835
+            },
+            {
+              "date": "2026-03-08",
+              "cost": 14.7005
+            },
+            {
+              "date": "2026-03-09",
+              "cost": 11.5853
+            },
+            {
+              "date": "2026-03-10",
+              "cost": 14.426
+            },
+            {
+              "date": "2026-03-11",
+              "cost": 7.3852
+            },
+            {
+              "date": "2026-03-12",
+              "cost": 10.4296
+            },
+            {
+              "date": "2026-03-13",
+              "cost": 14.0223
+            },
+            {
+              "date": "2026-03-14",
+              "cost": 15.0704
+            },
+            {
+              "date": "2026-03-15",
+              "cost": 9.5194
+            },
+            {
+              "date": "2026-03-16",
+              "cost": 17.7629
+            },
+            {
+              "date": "2026-03-17",
+              "cost": 15.4834
+            },
+            {
+              "date": "2026-03-18",
+              "cost": 40.6153
+            },
+            {
+              "date": "2026-03-19",
+              "cost": 15.0531
+            },
+            {
+              "date": "2026-03-20",
+              "cost": 14.697
+            },
+            {
+              "date": "2026-03-21",
+              "cost": 13.5348
+            },
+            {
+              "date": "2026-03-22",
+              "cost": 13.7239
+            },
+            {
+              "date": "2026-03-23",
+              "cost": 9.2755
+            },
+            {
+              "date": "2026-03-24",
+              "cost": 12.3666
+            },
+            {
+              "date": "2026-03-25",
+              "cost": 15.545
+            },
+            {
+              "date": "2026-03-26",
+              "cost": 14.175
+            },
+            {
+              "date": "2026-03-27",
+              "cost": 14.4971
+            },
+            {
+              "date": "2026-03-28",
+              "cost": 11.3142
+            },
+            {
+              "date": "2026-03-29",
+              "cost": 10.0145
+            },
+            {
+              "date": "2026-03-30",
+              "cost": 13.5408
+            },
+            {
+              "date": "2026-03-31",
+              "cost": 13.6363
+            },
+            {
+              "date": "2026-04-01",
+              "cost": 11.0543
+            },
+            {
+              "date": "2026-04-02",
+              "cost": 12.4921
+            },
+            {
+              "date": "2026-04-03",
+              "cost": 11.8112
+            },
+            {
+              "date": "2026-04-04",
+              "cost": 12.6479
+            },
+            {
+              "date": "2026-04-05",
+              "cost": 12.949
+            },
+            {
+              "date": "2026-04-06",
+              "cost": 8.7377
+            },
+            {
+              "date": "2026-04-07",
+              "cost": 9.6708
+            },
+            {
+              "date": "2026-04-08",
+              "cost": 14.6026
+            },
+            {
+              "date": "2026-04-09",
+              "cost": 19.9648
+            },
+            {
+              "date": "2026-04-10",
+              "cost": 12.7417
+            },
+            {
+              "date": "2026-04-11",
+              "cost": 10.7669
+            },
+            {
+              "date": "2026-04-12",
+              "cost": 8.0536
+            },
+            {
+              "date": "2026-04-13",
+              "cost": 12.8561
+            },
+            {
+              "date": "2026-04-14",
+              "cost": 16.7522
+            },
+            {
+              "date": "2026-04-15",
+              "cost": 11.5632
+            },
+            {
+              "date": "2026-04-16",
+              "cost": 16.9022
+            },
+            {
+              "date": "2026-04-17",
+              "cost": 13.9459
+            },
+            {
+              "date": "2026-04-18",
+              "cost": 23.257
+            },
+            {
+              "date": "2026-04-19",
+              "cost": 19.1577
+            },
+            {
+              "date": "2026-04-20",
+              "cost": 21.9387
+            },
+            {
+              "date": "2026-04-21",
+              "cost": 12.203
+            },
+            {
+              "date": "2026-04-22",
+              "cost": 15.8475
+            },
+            {
+              "date": "2026-04-23",
+              "cost": 12.3431
+            },
+            {
+              "date": "2026-04-24",
+              "cost": 15.3584
+            },
+            {
+              "date": "2026-04-25",
+              "cost": 10.5086
+            },
+            {
+              "date": "2026-04-26",
+              "cost": 12.971
+            },
+            {
+              "date": "2026-04-27",
+              "cost": 12.6188
+            },
+            {
+              "date": "2026-04-28",
+              "cost": 15.6366
+            },
+            {
+              "date": "2026-04-29",
+              "cost": 13.0802
+            },
+            {
+              "date": "2026-04-30",
+              "cost": 15.4217
+            },
+            {
+              "date": "2026-05-01",
+              "cost": 38.7447
+            },
+            {
+              "date": "2026-05-02",
+              "cost": 12.9345
+            },
+            {
+              "date": "2026-05-03",
+              "cost": 11.4682
+            },
+            {
+              "date": "2026-05-04",
+              "cost": 9.9184
+            },
+            {
+              "date": "2026-05-05",
+              "cost": 12.6625
+            },
+            {
+              "date": "2026-05-06",
+              "cost": 20.5001
+            },
+            {
+              "date": "2026-05-07",
+              "cost": 10.3396
+            },
+            {
+              "date": "2026-05-08",
+              "cost": 18.0108
+            },
+            {
+              "date": "2026-05-09",
+              "cost": 8.4659
+            },
+            {
+              "date": "2026-05-10",
+              "cost": 176.2006
+            },
+            {
+              "date": "2026-05-11",
+              "cost": 9.0347
+            },
+            {
+              "date": "2026-05-12",
+              "cost": 181.4718
+            },
+            {
+              "date": "2026-05-13",
+              "cost": 8.4999
+            },
+            {
+              "date": "2026-05-14",
+              "cost": 11.9534
+            },
+            {
+              "date": "2026-05-15",
+              "cost": 13.8761
+            },
+            {
+              "date": "2026-05-16",
+              "cost": 7.7883
+            },
+            {
+              "date": "2026-05-17",
+              "cost": 14.3834
+            },
+            {
+              "date": "2026-05-18",
+              "cost": 35.2908
+            },
+            {
+              "date": "2026-05-19",
+              "cost": 25.4213
+            },
+            {
+              "date": "2026-05-20",
+              "cost": 10.2376
+            },
+            {
+              "date": "2026-05-21",
+              "cost": 17.1038
+            },
+            {
+              "date": "2026-05-22",
+              "cost": 11.4439
+            },
+            {
+              "date": "2026-05-23",
+              "cost": 11.7717
+            },
+            {
+              "date": "2026-05-24",
+              "cost": 10.824
+            },
+            {
+              "date": "2026-05-25",
+              "cost": 15.0449
+            },
+            {
+              "date": "2026-05-26",
+              "cost": 9.9703
+            },
+            {
+              "date": "2026-05-27",
+              "cost": 8.1468
+            },
+            {
+              "date": "2026-05-28",
+              "cost": 12.7906
+            },
+            {
+              "date": "2026-05-29",
+              "cost": 20.4632
+            },
+            {
+              "date": "2026-05-30",
+              "cost": 13.678
+            },
+            {
+              "date": "2026-05-31",
+              "cost": 13.3267
+            },
+            {
+              "date": "2026-06-01",
+              "cost": 9.8817
+            },
+            {
+              "date": "2026-06-02",
+              "cost": 11.2002
+            },
+            {
+              "date": "2026-06-03",
+              "cost": 18.6094
+            },
+            {
+              "date": "2026-06-04",
+              "cost": 11.2845
+            },
+            {
+              "date": "2026-06-05",
+              "cost": 14.7675
+            },
+            {
+              "date": "2026-06-06",
+              "cost": 9.6081
+            },
+            {
+              "date": "2026-06-07",
+              "cost": 17.7503
+            },
+            {
+              "date": "2026-06-08",
+              "cost": 14.7543
+            },
+            {
+              "date": "2026-06-09",
+              "cost": 9.7204
+            },
+            {
+              "date": "2026-06-10",
+              "cost": 160.9999
+            },
+            {
+              "date": "2026-06-11",
+              "cost": 12.3673
+            },
+            {
+              "date": "2026-06-12",
+              "cost": 13.176
+            },
+            {
+              "date": "2026-06-13",
+              "cost": 12.359
+            },
+            {
+              "date": "2026-06-14",
+              "cost": 13.8819
+            },
+            {
+              "date": "2026-06-15",
+              "cost": 15.9276
+            },
+            {
+              "date": "2026-06-16",
+              "cost": 14.3608
+            },
+            {
+              "date": "2026-06-17",
+              "cost": 14.2511
+            },
+            {
+              "date": "2026-06-18",
+              "cost": 10.6113
+            },
+            {
+              "date": "2026-06-19",
+              "cost": 14.0782
+            },
+            {
+              "date": "2026-06-20",
+              "cost": 15.2211
+            },
+            {
+              "date": "2026-06-21",
+              "cost": 15.9583
+            },
+            {
+              "date": "2026-06-22",
+              "cost": 13.5121
+            },
+            {
+              "date": "2026-06-23",
+              "cost": 16.6639
+            },
+            {
+              "date": "2026-06-24",
+              "cost": 13.3312
+            },
+            {
+              "date": "2026-06-25",
+              "cost": 15.3965
+            },
+            {
+              "date": "2026-06-26",
+              "cost": 40.682
+            },
+            {
+              "date": "2026-06-27",
+              "cost": 10.2344
+            },
+            {
+              "date": "2026-06-28",
+              "cost": 13.4245
+            },
+            {
+              "date": "2026-06-29",
+              "cost": 15.9356
+            },
+            {
+              "date": "2026-06-30",
+              "cost": 124.3233
+            },
+            {
+              "date": "2026-07-01",
+              "cost": 12.1414
+            },
+            {
+              "date": "2026-07-02",
+              "cost": 18.3185
+            },
+            {
+              "date": "2026-07-03",
+              "cost": 17.6929
+            },
+            {
+              "date": "2026-07-04",
+              "cost": 10.2865
+            },
+            {
+              "date": "2026-07-05",
+              "cost": 13.0139
+            },
+            {
+              "date": "2026-07-06",
+              "cost": 9.3407
+            },
+            {
+              "date": "2026-07-07",
+              "cost": 10.0914
+            },
+            {
+              "date": "2026-07-08",
+              "cost": 15.9249
+            },
+            {
+              "date": "2026-07-09",
+              "cost": 16.2253
+            },
+            {
+              "date": "2026-07-10",
+              "cost": 12.4883
+            },
+            {
+              "date": "2026-07-11",
+              "cost": 16.4526
+            },
+            {
+              "date": "2026-07-12",
+              "cost": 13.1221
+            },
+            {
+              "date": "2026-07-13",
+              "cost": 15.6405
+            },
+            {
+              "date": "2026-07-14",
+              "cost": 14.0138
+            },
+            {
+              "date": "2026-07-15",
+              "cost": 11.381
+            },
+            {
+              "date": "2026-07-16",
+              "cost": 12.9625
+            },
+            {
+              "date": "2026-07-17",
+              "cost": 13.3765
+            },
+            {
+              "date": "2026-07-18",
+              "cost": 16.2536
+            },
+            {
+              "date": "2026-07-19",
+              "cost": 13.4627
+            },
+            {
+              "date": "2026-07-20",
+              "cost": 12.545
+            },
+            {
+              "date": "2026-07-21",
+              "cost": 13.7124
+            },
+            {
+              "date": "2026-07-22",
+              "cost": 10.7819
+            },
+            {
+              "date": "2026-07-23",
+              "cost": 14.5246
+            },
+            {
+              "date": "2026-07-24",
+              "cost": 8.4608
+            },
+            {
+              "date": "2026-07-25",
+              "cost": 17.3694
+            },
+            {
+              "date": "2026-07-26",
+              "cost": 33.7796
+            },
+            {
+              "date": "2026-07-27",
+              "cost": 15.8297
+            },
+            {
+              "date": "2026-07-28",
+              "cost": 44.8895
+            },
+            {
+              "date": "2026-07-29",
+              "cost": 7.6862
+            },
+            {
+              "date": "2026-07-30",
+              "cost": 8.9618
+            },
+            {
+              "date": "2026-07-31",
+              "cost": 79.6374
+            },
+            {
+              "date": "2026-08-01",
+              "cost": 5.9318
+            },
+            {
+              "date": "2026-08-02",
+              "cost": 10.6526
+            },
+            {
+              "date": "2026-08-03",
+              "cost": 10.8898
+            },
+            {
+              "date": "2026-08-04",
+              "cost": 11.6517
+            },
+            {
+              "date": "2026-08-05",
+              "cost": 8.1829
+            },
+            {
+              "date": "2026-08-06",
+              "cost": 10.7286
+            },
+            {
+              "date": "2026-08-07",
+              "cost": 10.8055
+            },
+            {
+              "date": "2026-08-08",
+              "cost": 6.6844
+            },
+            {
+              "date": "2026-08-09",
+              "cost": 9.443
+            },
+            {
+              "date": "2026-08-10",
+              "cost": 8.6547
+            },
+            {
+              "date": "2026-08-11",
+              "cost": 10.9764
+            },
+            {
+              "date": "2026-08-12",
+              "cost": 10.4252
+            },
+            {
+              "date": "2026-08-13",
+              "cost": 9.6317
+            },
+            {
+              "date": "2026-08-14",
+              "cost": 6.8582
+            },
+            {
+              "date": "2026-08-15",
+              "cost": 8.1179
+            },
+            {
+              "date": "2026-08-16",
+              "cost": 10.1482
+            },
+            {
+              "date": "2026-08-17",
+              "cost": 7.736
+            },
+            {
+              "date": "2026-08-18",
+              "cost": 10.1999
+            },
+            {
+              "date": "2026-08-19",
+              "cost": 10.2545
+            },
+            {
+              "date": "2026-08-20",
+              "cost": 45.1233
+            },
+            {
+              "date": "2026-08-21",
+              "cost": 6.2698
+            },
+            {
+              "date": "2026-08-22",
+              "cost": 8.8735
+            },
+            {
+              "date": "2026-08-23",
+              "cost": 9.7194
+            },
+            {
+              "date": "2026-08-24",
+              "cost": 13.8634
+            },
+            {
+              "date": "2026-08-25",
+              "cost": 7.3565
+            },
+            {
+              "date": "2026-08-26",
+              "cost": 9.4553
+            },
+            {
+              "date": "2026-08-27",
+              "cost": 12.7967
+            },
+            {
+              "date": "2026-08-28",
+              "cost": 5.6515
+            },
+            {
+              "date": "2026-08-29",
+              "cost": 9.4641
+            },
+            {
+              "date": "2026-08-30",
+              "cost": 7.8182
+            },
+            {
+              "date": "2026-08-31",
+              "cost": 117.5932
+            },
+            {
+              "date": "2026-09-01",
+              "cost": 12.2546
+            },
+            {
+              "date": "2026-09-02",
+              "cost": 8.8888
+            },
+            {
+              "date": "2026-09-03",
+              "cost": 10.5142
+            },
+            {
+              "date": "2026-09-04",
+              "cost": 9.6632
+            },
+            {
+              "date": "2026-09-05",
+              "cost": 10.4834
+            },
+            {
+              "date": "2026-09-06",
+              "cost": 10.7187
+            },
+            {
+              "date": "2026-09-07",
+              "cost": 13.6166
+            },
+            {
+              "date": "2026-09-08",
+              "cost": 15.3359
+            },
+            {
+              "date": "2026-09-09",
+              "cost": 9.7667
+            },
+            {
+              "date": "2026-09-10",
+              "cost": 12.0283
+            },
+            {
+              "date": "2026-09-11",
+              "cost": 14.5047
+            },
+            {
+              "date": "2026-09-12",
+              "cost": 14.9736
+            },
+            {
+              "date": "2026-09-13",
+              "cost": 50.6194
+            },
+            {
+              "date": "2026-09-14",
+              "cost": 13.0048
+            },
+            {
+              "date": "2026-09-15",
+              "cost": 10.5414
+            },
+            {
+              "date": "2026-09-16",
+              "cost": 10.9523
+            },
+            {
+              "date": "2026-09-17",
+              "cost": 14.5646
+            },
+            {
+              "date": "2026-09-18",
+              "cost": 29.2921
+            },
+            {
+              "date": "2026-09-19",
+              "cost": 10.0123
+            },
+            {
+              "date": "2026-09-20",
+              "cost": 11.9638
+            },
+            {
+              "date": "2026-09-21",
+              "cost": 8.7954
+            },
+            {
+              "date": "2026-09-22",
+              "cost": 35.9964
+            },
+            {
+              "date": "2026-09-23",
+              "cost": 11.2807
+            },
+            {
+              "date": "2026-09-24",
+              "cost": 43.5082
+            },
+            {
+              "date": "2026-09-25",
+              "cost": 11.0558
+            },
+            {
+              "date": "2026-09-26",
+              "cost": 12.3672
+            },
+            {
+              "date": "2026-09-27",
+              "cost": 10.2595
+            },
+            {
+              "date": "2026-09-28",
+              "cost": 11.603
+            },
+            {
+              "date": "2026-09-29",
+              "cost": 12.8992
+            },
+            {
+              "date": "2026-09-30",
+              "cost": 114.5021
+            },
+            {
+              "date": "2026-10-01",
+              "cost": 17.1281
+            },
+            {
+              "date": "2026-10-02",
+              "cost": 13.6278
+            },
+            {
+              "date": "2026-10-03",
+              "cost": 13.3868
+            },
+            {
+              "date": "2026-10-04",
+              "cost": 14.9811
+            },
+            {
+              "date": "2026-10-05",
+              "cost": 22.5155
+            },
+            {
+              "date": "2026-10-06",
+              "cost": 13.3798
+            },
+            {
+              "date": "2026-10-07",
+              "cost": 19.025
+            },
+            {
+              "date": "2026-10-08",
+              "cost": 23.9205
+            },
+            {
+              "date": "2026-10-09",
+              "cost": 21.479
+            },
+            {
+              "date": "2026-10-10",
+              "cost": 14.049
+            },
+            {
+              "date": "2026-10-11",
+              "cost": 17.8557
+            },
+            {
+              "date": "2026-10-12",
+              "cost": 14.6289
+            },
+            {
+              "date": "2026-10-13",
+              "cost": 21.2351
+            },
+            {
+              "date": "2026-10-14",
+              "cost": 12.1426
+            },
+            {
+              "date": "2026-10-15",
+              "cost": 20.5799
+            },
+            {
+              "date": "2026-10-16",
+              "cost": 16.884
+            },
+            {
+              "date": "2026-10-17",
+              "cost": 15.1658
+            },
+            {
+              "date": "2026-10-18",
+              "cost": 15.2185
+            },
+            {
+              "date": "2026-10-19",
+              "cost": 5.5661
+            },
+            {
+              "date": "2026-10-20",
+              "cost": 15.1188
+            },
+            {
+              "date": "2026-10-21",
+              "cost": 14.3746
+            },
+            {
+              "date": "2026-10-22",
+              "cost": 17.2287
+            },
+            {
+              "date": "2026-10-23",
+              "cost": 8.4614
+            },
+            {
+              "date": "2026-10-24",
+              "cost": 16.9763
+            },
+            {
+              "date": "2026-10-25",
+              "cost": 10.7115
+            },
+            {
+              "date": "2026-10-26",
+              "cost": 21.3849
+            },
+            {
+              "date": "2026-10-27",
+              "cost": 12.4046
+            },
+            {
+              "date": "2026-10-28",
+              "cost": 16.5005
+            },
+            {
+              "date": "2026-10-29",
+              "cost": 9.3134
+            },
+            {
+              "date": "2026-10-30",
+              "cost": 12.024
+            },
+            {
+              "date": "2026-10-31",
+              "cost": 52.3426
+            },
+            {
+              "date": "2026-11-01",
+              "cost": 13.4549
+            },
+            {
+              "date": "2026-11-02",
+              "cost": 19.6466
+            },
+            {
+              "date": "2026-11-03",
+              "cost": 10.5138
+            },
+            {
+              "date": "2026-11-04",
+              "cost": 14.4173
+            },
+            {
+              "date": "2026-11-05",
+              "cost": 15.8958
+            },
+            {
+              "date": "2026-11-06",
+              "cost": 5.9027
+            },
+            {
+              "date": "2026-11-07",
+              "cost": 12.1037
+            },
+            {
+              "date": "2026-11-08",
+              "cost": 14.1963
+            },
+            {
+              "date": "2026-11-09",
+              "cost": 9.8679
+            },
+            {
+              "date": "2026-11-10",
+              "cost": 13.8547
+            },
+            {
+              "date": "2026-11-11",
+              "cost": 14.2233
+            },
+            {
+              "date": "2026-11-12",
+              "cost": 11.8953
+            },
+            {
+              "date": "2026-11-13",
+              "cost": 8.1835
+            },
+            {
+              "date": "2026-11-14",
+              "cost": 13.2918
+            },
+            {
+              "date": "2026-11-15",
+              "cost": 15.7863
+            },
+            {
+              "date": "2026-11-16",
+              "cost": 16.4733
+            },
+            {
+              "date": "2026-11-17",
+              "cost": 8.9719
+            },
+            {
+              "date": "2026-11-18",
+              "cost": 11.2359
+            },
+            {
+              "date": "2026-11-19",
+              "cost": 15.39
+            },
+            {
+              "date": "2026-11-20",
+              "cost": 10.8963
+            },
+            {
+              "date": "2026-11-21",
+              "cost": 12.6602
+            },
+            {
+              "date": "2026-11-22",
+              "cost": 15.4259
+            },
+            {
+              "date": "2026-11-23",
+              "cost": 13.4653
+            },
+            {
+              "date": "2026-11-24",
+              "cost": 10.5281
+            },
+            {
+              "date": "2026-11-25",
+              "cost": 18.345
+            },
+            {
+              "date": "2026-11-26",
+              "cost": 12.6173
+            },
+            {
+              "date": "2026-11-27",
+              "cost": 10.0251
+            },
+            {
+              "date": "2026-11-28",
+              "cost": 15.3365
+            },
+            {
+              "date": "2026-11-29",
+              "cost": 10.9937
+            },
+            {
+              "date": "2026-11-30",
+              "cost": 17.2667
+            },
+            {
+              "date": "2026-12-01",
+              "cost": 14.2718
+            },
+            {
+              "date": "2026-12-02",
+              "cost": 13.9453
+            },
+            {
+              "date": "2026-12-03",
+              "cost": 15.3044
+            },
+            {
+              "date": "2026-12-04",
+              "cost": 5.9502
+            },
+            {
+              "date": "2026-12-05",
+              "cost": 12.5919
+            },
+            {
+              "date": "2026-12-06",
+              "cost": 11.0122
+            },
+            {
+              "date": "2026-12-07",
+              "cost": 9.3788
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0044
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-04",
-          "cost": 5955.2173,
-          "gross": 9126.9599,
-          "activeDays": 205,
-          "costPerActiveDay": 29.0498,
+          "cost": 5974.1422,
+          "gross": 9155.5938,
+          "activeDays": 206,
+          "costPerActiveDay": 29.0007,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4820.9062
+              "cost": 4833.1856
             },
             {
               "name": "Networking",
-              "cost": 780.7836
+              "cost": 787.0582
             },
             {
               "name": "Cloud Storage",
-              "cost": 238.4582
+              "cost": 238.6627
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 114.8969
+              "cost": 115.0633
             },
             {
               "name": "Artifact Registry",
@@ -34919,7 +35058,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 37.4991
+              "cost": 41.9478
             },
             {
               "date": "2026-11-01",
@@ -34939,7 +35078,7 @@
             },
             {
               "date": "2026-11-05",
-              "cost": 15.0728
+              "cost": 15.0729
             },
             {
               "date": "2026-11-06",
@@ -35063,36 +35202,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 15.6249
+              "cost": 16.4571
             },
             {
               "date": "2026-12-07",
-              "cost": 0.0777
+              "cost": 13.7156
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.006
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-20",
-          "cost": 5954.4284,
-          "gross": 9171.2739,
-          "activeDays": 300,
-          "costPerActiveDay": 19.8481,
+          "cost": 5972.7937,
+          "gross": 9198.1258,
+          "activeDays": 301,
+          "costPerActiveDay": 19.8432,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4800.4641
+              "cost": 4812.153
             },
             {
               "name": "Networking",
-              "cost": 805.3415
+              "cost": 811.6405
             },
             {
               "name": "Cloud Storage",
-              "cost": 241.4384
+              "cost": 241.6488
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 107.0211
+              "cost": 107.1881
             },
             {
               "name": "Artifact Registry",
@@ -36322,7 +36465,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 40.5712
+              "cost": 44.9832
             },
             {
               "date": "2026-11-01",
@@ -36466,36 +36609,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 10.1562
+              "cost": 10.2643
             },
             {
               "date": "2026-12-07",
-              "cost": 2.7976
+              "cost": 16.6301
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0127
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-27",
-          "cost": 5946.4354,
-          "gross": 9126.6649,
-          "activeDays": 294,
-          "costPerActiveDay": 20.226,
+          "cost": 5963.5884,
+          "gross": 9154.5666,
+          "activeDays": 295,
+          "costPerActiveDay": 20.2156,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4771.8856
+              "cost": 4783.9292
             },
             {
               "name": "Networking",
-              "cost": 821.9992
+              "cost": 826.7737
             },
             {
               "name": "Cloud Storage",
-              "cost": 242.7908
+              "cost": 242.976
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 109.6016
+              "cost": 109.7513
             },
             {
               "name": "Artifact Registry",
@@ -37725,7 +37872,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 41.5534
+              "cost": 45.9863
             },
             {
               "date": "2026-11-01",
@@ -37869,36 +38016,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 14.9226
+              "cost": 15.0406
             },
             {
               "date": "2026-12-07",
-              "cost": 0.068
+              "cost": 12.6656
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0045
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-14",
-          "cost": 5862.7067,
-          "gross": 9062.5077,
+          "cost": 5877.4196,
+          "gross": 9085.5651,
           "activeDays": 251,
-          "costPerActiveDay": 23.3574,
+          "costPerActiveDay": 23.416,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4673.9972
+              "cost": 4685.2248
             },
             {
               "name": "Networking",
-              "cost": 837.9818
+              "cost": 841.1102
             },
             {
               "name": "Cloud Storage",
-              "cost": 236.9303
+              "cost": 237.1551
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 113.609
+              "cost": 113.7411
             },
             {
               "name": "Artifact Registry",
@@ -39128,7 +39279,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 43.1289
+              "cost": 47.6277
             },
             {
               "date": "2026-11-01",
@@ -39264,7 +39415,7 @@
             },
             {
               "date": "2026-12-04",
-              "cost": 14.1722
+              "cost": 14.1721
             },
             {
               "date": "2026-12-05",
@@ -39272,36 +39423,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 15.9674
+              "cost": 16.0978
             },
             {
               "date": "2026-12-07",
-              "cost": 0.0676
+              "cost": 10.1299
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0215
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-22",
-          "cost": 5828.8223,
-          "gross": 9061.2665,
-          "activeDays": 292,
-          "costPerActiveDay": 19.9617,
+          "cost": 5844.1163,
+          "gross": 9084.1392,
+          "activeDays": 293,
+          "costPerActiveDay": 19.9458,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4728.6206
+              "cost": 4739.7479
             },
             {
               "name": "Networking",
-              "cost": 756.0997
+              "cost": 759.233
             },
             {
               "name": "Cloud Storage",
-              "cost": 239.3413
+              "cost": 240.2542
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 104.5895
+              "cost": 104.71
             },
             {
               "name": "Artifact Registry",
@@ -40531,7 +40686,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 22.9295
+              "cost": 24.6512
             },
             {
               "date": "2026-11-01",
@@ -40675,36 +40830,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 12.8602
+              "cost": 13.6739
             },
             {
               "date": "2026-12-07",
-              "cost": 0.0824
+              "cost": 12.8206
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0204
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-10",
-          "cost": 5709.2801,
-          "gross": 8710.9948,
-          "activeDays": 308,
-          "costPerActiveDay": 18.5366,
+          "cost": 5724.8364,
+          "gross": 8737.2852,
+          "activeDays": 309,
+          "costPerActiveDay": 18.527,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4519.7419
+              "cost": 4533.3702
             },
             {
               "name": "Networking",
-              "cost": 796.3844
+              "cost": 798.0162
             },
             {
               "name": "Cloud Storage",
-              "cost": 272.2726
+              "cost": 272.4755
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 120.7216
+              "cost": 120.8149
             },
             {
               "name": "Artifact Registry",
@@ -41934,7 +42093,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 52.8493
+              "cost": 58.7314
             },
             {
               "date": "2026-11-01",
@@ -42078,36 +42237,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 14.8361
+              "cost": 14.9417
             },
             {
               "date": "2026-12-07",
-              "cost": 0.0948
+              "cost": 9.6596
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0038
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-26",
-          "cost": 5695.0088,
-          "gross": 8908.164,
-          "activeDays": 308,
-          "costPerActiveDay": 18.4903,
+          "cost": 5711.5508,
+          "gross": 8933.2076,
+          "activeDays": 309,
+          "costPerActiveDay": 18.484,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4573.6303
+              "cost": 4584.4936
             },
             {
               "name": "Networking",
-              "cost": 776.5648
+              "cost": 781.258
             },
             {
               "name": "Cloud Storage",
-              "cost": 232.0512
+              "cost": 232.8987
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 112.5875
+              "cost": 112.7255
             },
             {
               "name": "Artifact Registry",
@@ -43337,7 +43500,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 40.0663
+              "cost": 44.4524
             },
             {
               "date": "2026-11-01",
@@ -43481,36 +43644,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 11.3388
+              "cost": 11.4734
             },
             {
               "date": "2026-12-07",
-              "cost": 4.3611
+              "cost": 16.3784
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.004
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-02",
-          "cost": 5644.1709,
-          "gross": 8689.7333,
-          "activeDays": 296,
-          "costPerActiveDay": 19.0681,
+          "cost": 5659.3821,
+          "gross": 8713.6024,
+          "activeDays": 297,
+          "costPerActiveDay": 19.0552,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4492.4605
+              "cost": 4504.2359
             },
             {
               "name": "Networking",
-              "cost": 783.3654
+              "cost": 786.4854
             },
             {
               "name": "Cloud Storage",
-              "cost": 255.57
+              "cost": 255.763
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 112.6102
+              "cost": 112.733
             },
             {
               "name": "Artifact Registry",
@@ -44740,7 +44907,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 40.5329
+              "cost": 45.0041
             },
             {
               "date": "2026-11-01",
@@ -44884,36 +45051,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 14.9935
+              "cost": 15.2892
             },
             {
               "date": "2026-12-07",
-              "cost": 0.0712
+              "cost": 10.5102
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0053
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-17",
-          "cost": 5618.5439,
-          "gross": 8605.4882,
-          "activeDays": 296,
-          "costPerActiveDay": 18.9816,
+          "cost": 5631.8388,
+          "gross": 8625.4007,
+          "activeDays": 297,
+          "costPerActiveDay": 18.9624,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4509.7183
+              "cost": 4519.4702
             },
             {
               "name": "Networking",
-              "cost": 754.2216
+              "cost": 756.1601
             },
             {
               "name": "Cloud Storage",
-              "cost": 242.323
+              "cost": 243.8185
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 112.126
+              "cost": 112.235
             },
             {
               "name": "Artifact Registry",
@@ -46143,7 +46314,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 35.3048
+              "cost": 39.4128
             },
             {
               "date": "2026-11-01",
@@ -46287,36 +46458,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 12.3465
+              "cost": 12.4762
             },
             {
               "date": "2026-12-07",
-              "cost": 3.2584
+              "cost": 12.3111
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0045
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-05",
-          "cost": 5614.0697,
-          "gross": 8713.2415,
-          "activeDays": 304,
-          "costPerActiveDay": 18.4673,
+          "cost": 5629.3144,
+          "gross": 8736.5874,
+          "activeDays": 305,
+          "costPerActiveDay": 18.4568,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4479.4313
+              "cost": 4491.0512
             },
             {
               "name": "Networking",
-              "cost": 784.8109
+              "cost": 788.0421
             },
             {
               "name": "Cloud Storage",
-              "cost": 240.5955
+              "cost": 240.8472
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 109.0773
+              "cost": 109.2192
             },
             {
               "name": "Artifact Registry",
@@ -47546,7 +47721,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 20.5195
+              "cost": 22.4755
             },
             {
               "date": "2026-11-01",
@@ -47650,7 +47825,7 @@
             },
             {
               "date": "2026-11-26",
-              "cost": 16.6218
+              "cost": 16.6219
             },
             {
               "date": "2026-11-27",
@@ -47690,36 +47865,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 9.5289
+              "cost": 9.9314
             },
             {
               "date": "2026-12-07",
-              "cost": 0.0692
+              "cost": 12.9347
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0206
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-03",
-          "cost": 5597.1177,
-          "gross": 8524.722,
-          "activeDays": 292,
-          "costPerActiveDay": 19.1682,
+          "cost": 5609.8526,
+          "gross": 8545.1162,
+          "activeDays": 293,
+          "costPerActiveDay": 19.1463,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4423.6934
+              "cost": 4432.9186
             },
             {
               "name": "Networking",
-              "cost": 809.3538
+              "cost": 812.5348
             },
             {
               "name": "Cloud Storage",
-              "cost": 255.515
+              "cost": 255.7208
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 108.3928
+              "cost": 108.5157
             },
             {
               "name": "Artifact Registry",
@@ -48949,7 +49128,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 15.9944
+              "cost": 17.4559
             },
             {
               "date": "2026-11-01",
@@ -49093,36 +49272,40 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 17.0659
+              "cost": 17.6724
             },
             {
               "date": "2026-12-07",
-              "cost": 0.0826
+              "cost": 10.7423
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0072
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-11",
-          "cost": 5499.7925,
-          "gross": 8365.5799,
-          "activeDays": 313,
-          "costPerActiveDay": 17.5712,
+          "cost": 5509.0561,
+          "gross": 8380.019,
+          "activeDays": 314,
+          "costPerActiveDay": 17.5448,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4343.1476
+              "cost": 4350.4946
             },
             {
               "name": "Networking",
-              "cost": 796.6752
+              "cost": 798.2373
             },
             {
               "name": "Cloud Storage",
-              "cost": 244.3843
+              "cost": 244.645
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 115.4155
+              "cost": 115.5093
             },
             {
               "name": "Artifact Registry",
@@ -50352,7 +50535,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 22.6775
+              "cost": 24.6428
             },
             {
               "date": "2026-11-01",
@@ -50496,28 +50679,32 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 10.2401
+              "cost": 10.3793
             },
             {
               "date": "2026-12-07",
-              "cost": 1.8764
+              "cost": 9.0224
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0131
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-scale-project",
-          "cost": 35.2844,
-          "gross": 35.2844,
+          "cost": 35.3724,
+          "gross": 35.3724,
           "activeDays": 209,
-          "costPerActiveDay": 0.1688,
+          "costPerActiveDay": 0.1692,
           "breakdown": [
             {
               "name": "Cloud Monitoring",
-              "cost": 23.97
+              "cost": 24.0094
             },
             {
               "name": "Cloud Storage",
-              "cost": 11.3144
+              "cost": 11.363
             }
           ],
           "daily": [
@@ -51739,7 +51926,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 0.2633
+              "cost": 0.2975
             },
             {
               "date": "2026-11-01",
@@ -51883,24 +52070,28 @@
             },
             {
               "date": "2026-12-06",
-              "cost": 0.0315
+              "cost": 0.0558
             },
             {
               "date": "2026-12-07",
-              "cost": 0.0041
+              "cost": 0.0314
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0022
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-12",
-          "cost": 23.3372,
-          "gross": 23.3372,
+          "cost": 23.3753,
+          "gross": 23.3753,
           "activeDays": 243,
-          "costPerActiveDay": 0.096,
+          "costPerActiveDay": 0.0962,
           "breakdown": [
             {
               "name": "Cloud Monitoring",
-              "cost": 22.2454
+              "cost": 22.2835
             },
             {
               "name": "Cloud Storage",
@@ -53126,7 +53317,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 0.088
+              "cost": 0.0973
             },
             {
               "date": "2026-11-01",
@@ -53274,7 +53465,11 @@
             },
             {
               "date": "2026-12-07",
-              "cost": 0.0038
+              "cost": 0.0301
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0025
             }
           ]
         }
@@ -53282,23 +53477,23 @@
       "breakdown": [
         {
           "name": "Compute Engine",
-          "cost": 444211.8902
+          "cost": 445361.2395
         },
         {
           "name": "Networking",
-          "cost": 57191.9786
+          "cost": 57529.0536
         },
         {
           "name": "Cloud Storage",
-          "cost": 9608.2596
+          "cost": 9619.3343
         },
         {
           "name": "Cloud Monitoring",
-          "cost": 8496.7944
+          "cost": 8505.2219
         },
         {
           "name": "Artifact Registry",
-          "cost": 68.0674
+          "cost": 68.2785
         },
         {
           "name": "Cloud Logging",
@@ -54524,7 +54719,7 @@
         },
         {
           "date": "2026-10-31",
-          "cost": 2063.8713
+          "cost": 2258.7434
         },
         {
           "date": "2026-11-01",
@@ -54544,7 +54739,7 @@
         },
         {
           "date": "2026-11-05",
-          "cost": 1424.0109
+          "cost": 1424.011
         },
         {
           "date": "2026-11-06",
@@ -54592,7 +54787,7 @@
         },
         {
           "date": "2026-11-17",
-          "cost": 947.7128
+          "cost": 947.7129
         },
         {
           "date": "2026-11-18",
@@ -54600,7 +54795,7 @@
         },
         {
           "date": "2026-11-19",
-          "cost": 1840.0649
+          "cost": 1840.065
         },
         {
           "date": "2026-11-20",
@@ -54620,7 +54815,7 @@
         },
         {
           "date": "2026-11-24",
-          "cost": 500.7711
+          "cost": 500.771
         },
         {
           "date": "2026-11-25",
@@ -54628,7 +54823,7 @@
         },
         {
           "date": "2026-11-26",
-          "cost": 517.4256
+          "cost": 517.4257
         },
         {
           "date": "2026-11-27",
@@ -54640,7 +54835,7 @@
         },
         {
           "date": "2026-11-29",
-          "cost": 1848.2593
+          "cost": 1848.2592
         },
         {
           "date": "2026-11-30",
@@ -54656,11 +54851,11 @@
         },
         {
           "date": "2026-12-03",
-          "cost": 1504.0083
+          "cost": 1504.0082
         },
         {
           "date": "2026-12-04",
-          "cost": 3524.6579
+          "cost": 3524.6578
         },
         {
           "date": "2026-12-05",
@@ -54668,11 +54863,15 @@
         },
         {
           "date": "2026-12-06",
-          "cost": 492.9986
+          "cost": 512.5655
         },
         {
           "date": "2026-12-07",
-          "cost": 37.1491
+          "cost": 1328.1097
+        },
+        {
+          "date": "2026-12-08",
+          "cost": 0.738
         }
       ],
       "monthly": [
@@ -54728,18 +54927,18 @@
         },
         {
           "month": "2026-10",
-          "cost": 37116.8135,
-          "gross": 54804.1694
+          "cost": 37311.6856,
+          "gross": 55119.5004
         },
         {
           "month": "2026-11",
-          "cost": 37938.2732,
-          "gross": 53937.4408
+          "cost": 37938.2734,
+          "gross": 53937.441
         },
         {
           "month": "2026-12",
-          "cost": 8361.1599,
-          "gross": 11869.401
+          "cost": 9672.4252,
+          "gross": 13709.8272
         }
       ]
     },
@@ -54748,51 +54947,51 @@
       "groupKind": "account",
       "note": "AWS has no activated `prow.k8s.io/job` cost allocation tag, so this is the spend of the dedicated scale boskos accounts (UnblendedCost, refunds/credits excluded). These accounts are credit funded — the figure is consumption at list price, not cash out.",
       "currency": "USD",
-      "total": 235793.6913,
-      "totalGross": 235793.6913,
+      "total": 237977.9042,
+      "totalGross": 237977.9042,
       "groups": [
         {
           "name": "k8s-infra-e2e-boskos-scale-001",
-          "cost": 235445.5053,
-          "gross": 235445.5053,
-          "activeDays": 337,
-          "costPerActiveDay": 698.6514,
+          "cost": 237629.5847,
+          "gross": 237629.5847,
+          "activeDays": 339,
+          "costPerActiveDay": 700.9722,
           "breakdown": [
             {
               "name": "USE2-BoxUsage:t3a.medium",
-              "cost": 144521.1832
+              "cost": 145835.4009
             },
             {
               "name": "USE2-PublicIPv4:InUseAddress",
-              "cost": 22134.3201
+              "cost": 22326.1517
             },
             {
               "name": "USE2-BoxUsage:t3.medium",
-              "cost": 19645.5692
+              "cost": 19830.3607
             },
             {
               "name": "Dollar",
-              "cost": 10998.3062
+              "cost": 11131.2864
             },
             {
               "name": "USE2-EBS:VolumeUsage.gp3",
-              "cost": 9700.4972
+              "cost": 9779.7215
             },
             {
               "name": "USE2-DataTransfer-Regional-Bytes",
-              "cost": 8453.3068
+              "cost": 8532.6352
             },
             {
               "name": "USE2-EBS:VolumeP-IOPS.io2",
-              "cost": 5530.9238
+              "cost": 5584.9292
+            },
+            {
+              "name": "Other",
+              "cost": 3499.6332
             },
             {
               "name": "USE2-CPUCredits:t3a",
               "cost": 3437.2794
-            },
-            {
-              "name": "Other",
-              "cost": 3415.6306
             },
             {
               "name": "USE2-BoxUsage:c8i.24xlarge",
@@ -54800,15 +54999,15 @@
             },
             {
               "name": "USE2-BoxUsage:c8a.8xlarge",
-              "cost": 1255.8256
+              "cost": 1253.8196
             },
             {
               "name": "USE2-BoxUsage:c8a.24xlarge",
-              "cost": 1180.448
+              "cost": 1226.4054
             },
             {
               "name": "Other",
-              "cost": 2484.7616
+              "cost": 2504.5079
             }
           ],
           "daily": [
@@ -56150,7 +56349,7 @@
             },
             {
               "date": "2026-12-01",
-              "cost": 2461.5457
+              "cost": 2594.5259
             },
             {
               "date": "2026-12-02",
@@ -56174,16 +56373,20 @@
             },
             {
               "date": "2026-12-07",
-              "cost": 114.1485
+              "cost": 1521.2766
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 643.9711
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-002",
-          "cost": 348.186,
-          "gross": 348.186,
+          "cost": 348.3195,
+          "gross": 348.3195,
           "activeDays": 13,
-          "costPerActiveDay": 26.7835,
+          "costPerActiveDay": 26.7938,
           "breakdown": [
             {
               "name": "NoUsageType",
@@ -56191,51 +56394,51 @@
             },
             {
               "name": "CW:GMD-Metrics",
-              "cost": 10.0578
+              "cost": 10.1563
             },
             {
               "name": "Other",
-              "cost": 2.2633
+              "cost": 2.2731
             },
             {
               "name": "CW:Requests",
-              "cost": 1.2101
+              "cost": 1.2293
             },
             {
               "name": "USE1-SC-API-Calls",
               "cost": 0.189
             },
             {
-              "name": "EU-CW:Requests",
-              "cost": 0.111
+              "name": "APS2-CW:Requests",
+              "cost": 0.1109
             },
             {
               "name": "APN2-CW:Requests",
-              "cost": 0.1105
+              "cost": 0.1109
             },
             {
-              "name": "EUC1-CW:Requests",
-              "cost": 0.1104
-            },
-            {
-              "name": "APS2-CW:Requests",
-              "cost": 0.1081
+              "name": "EU-CW:Requests",
+              "cost": 0.1102
             },
             {
               "name": "EUW3-CW:Requests",
-              "cost": 0.1073
+              "cost": 0.11
             },
             {
-              "name": "APS3-CW:Requests",
-              "cost": 0.1072
+              "name": "EUC1-CW:Requests",
+              "cost": 0.1097
             },
             {
               "name": "CAN1-CW:Requests",
-              "cost": 0.1048
+              "cost": 0.1062
+            },
+            {
+              "name": "USW2-CW:Requests",
+              "cost": 0.106
             },
             {
               "name": "Other",
-              "cost": 0.8248
+              "cost": 0.8262
             }
           ],
           "daily": [
@@ -57601,7 +57804,11 @@
             },
             {
               "date": "2026-12-07",
-              "cost": 0.0159
+              "cost": 0.1
+            },
+            {
+              "date": "2026-12-08",
+              "cost": 0.0494
             }
           ]
         }
@@ -57609,39 +57816,39 @@
       "breakdown": [
         {
           "name": "USE2-BoxUsage:t3a.medium",
-          "cost": 144521.1832
+          "cost": 145835.4009
         },
         {
           "name": "USE2-PublicIPv4:InUseAddress",
-          "cost": 22134.3201
+          "cost": 22326.1517
         },
         {
           "name": "USE2-BoxUsage:t3.medium",
-          "cost": 19645.5692
+          "cost": 19830.3607
         },
         {
           "name": "Dollar",
-          "cost": 10998.3062
+          "cost": 11131.2864
         },
         {
           "name": "USE2-EBS:VolumeUsage.gp3",
-          "cost": 9700.4972
+          "cost": 9779.7215
         },
         {
           "name": "USE2-DataTransfer-Regional-Bytes",
-          "cost": 8453.3068
+          "cost": 8532.6352
         },
         {
           "name": "USE2-EBS:VolumeP-IOPS.io2",
-          "cost": 5530.9238
+          "cost": 5584.9292
+        },
+        {
+          "name": "Other",
+          "cost": 3501.9063
         },
         {
           "name": "USE2-CPUCredits:t3a",
           "cost": 3437.2794
-        },
-        {
-          "name": "Other",
-          "cost": 3417.8939
         },
         {
           "name": "USE2-BoxUsage:c8i.24xlarge",
@@ -57649,15 +57856,15 @@
         },
         {
           "name": "USE2-BoxUsage:c8a.8xlarge",
-          "cost": 1255.8256
+          "cost": 1253.8196
         },
         {
           "name": "USE2-BoxUsage:c8a.24xlarge",
-          "cost": 1180.448
+          "cost": 1226.4054
         },
         {
           "name": "Other",
-          "cost": 2830.6843
+          "cost": 2850.5543
         }
       ],
       "daily": [
@@ -58999,7 +59206,7 @@
         },
         {
           "date": "2026-12-01",
-          "cost": 2487.738
+          "cost": 2620.7182
         },
         {
           "date": "2026-12-02",
@@ -59023,7 +59230,11 @@
         },
         {
           "date": "2026-12-07",
-          "cost": 114.1644
+          "cost": 1521.3766
+        },
+        {
+          "date": "2026-12-08",
+          "cost": 644.0205
         }
       ],
       "monthly": [
@@ -59084,8 +59295,8 @@
         },
         {
           "month": "2026-12",
-          "cost": 10610.8525,
-          "gross": 10610.8525
+          "cost": 12795.0654,
+          "gross": 12795.0654
         }
       ]
     }
