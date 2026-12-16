@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-15T01:15:40.140017757Z",
+  "generatedAt": "2026-12-16T02:09:18.337482888Z",
   "start": "2025-12-31",
-  "end": "2026-12-14",
+  "end": "2026-12-15",
   "clouds": [
     {
       "cloud": "gcp",
       "groupKind": "job",
       "note": "Cost per prow job from the BigQuery billing export label `prow_k8s_io_job`, net of committed-use/sustained-use discounts (tax and adjustments excluded). Only jobs whose name contains \"scale\" or \"performance\" are shown. The label only exists from 2026-04-28 onwards — for older months use the project view.",
       "currency": "USD",
-      "total": 200749.6055,
-      "totalGross": 287693.9419,
+      "total": 201567.6551,
+      "totalGross": 288956.4519,
       "groups": [
         {
           "name": "ci-kubernetes-e2e-gce-scale-performance-5000",
-          "cost": 47909.6344,
-          "gross": 65065.444,
-          "activeDays": 112,
-          "costPerActiveDay": 427.7646,
+          "cost": 48050.1455,
+          "gross": 65304.1758,
+          "activeDays": 113,
+          "costPerActiveDay": 425.2225,
           "breakdown": [
             {
               "name": "E2 Instance Core running in Americas",
-              "cost": 28305.906
+              "cost": 28385.3279
             },
             {
               "name": "E2 Instance Ram running in Americas",
-              "cost": 15176.5257
+              "cost": 15218.9537
             },
             {
               "name": "Regional Internal Passthrough Network Load Balancer Outbound Data Processing for South Carolina (us-east1)",
-              "cost": 1015.1285
+              "cost": 1018.314
             },
             {
               "name": "Network Inter Zone Data Transfer Out",
-              "cost": 918.2977
+              "cost": 920.7247
             },
             {
               "name": "C4 Instance Core running in Americas",
@@ -40,15 +40,15 @@
             },
             {
               "name": "C4D Instance Core running in Americas",
-              "cost": 597.6141
+              "cost": 603.9102
             },
             {
               "name": "Other",
-              "cost": 281.459
+              "cost": 282.948
             },
             {
               "name": "C3 Instance Core running in Americas",
-              "cost": 278.6675
+              "cost": 279.4112
             },
             {
               "name": "C4 Instance Ram running in Americas",
@@ -56,11 +56,11 @@
             },
             {
               "name": "C4D Instance Ram running in Americas",
-              "cost": 265.7773
+              "cost": 269.2288
             },
             {
               "name": "Network Inter Region Data Transfer Out from Americas to Americas",
-              "cost": 103.0109
+              "cost": 104.0793
             },
             {
               "name": "C3 Instance Ram running in Americas",
@@ -498,7 +498,7 @@
             },
             {
               "date": "2026-12-03",
-              "cost": 398.0721
+              "cost": 398.0722
             },
             {
               "date": "2026-12-05",
@@ -519,23 +519,27 @@
             {
               "date": "2026-12-13",
               "cost": 365.8537
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 140.511
             }
           ]
         },
         {
           "name": "ci-kubernetes-e2e-gce-scale-performance-5000-experimental",
-          "cost": 40477.3227,
-          "gross": 55350.1224,
+          "cost": 40866.1826,
+          "gross": 55873.0554,
           "activeDays": 4,
-          "costPerActiveDay": 10119.3307,
+          "costPerActiveDay": 10216.5457,
           "breakdown": [
             {
               "name": "E2 Instance Core running in Americas",
-              "cost": 22715.8366
+              "cost": 22931.2135
             },
             {
               "name": "E2 Instance Ram running in Americas",
-              "cost": 12179.6561
+              "cost": 12295.1395
             },
             {
               "name": "C4 Instance Core running in Americas",
@@ -543,11 +547,11 @@
             },
             {
               "name": "Network Inter Zone Data Transfer Out",
-              "cost": 1091.6228
+              "cost": 1101.3421
             },
             {
               "name": "Regional Internal Passthrough Network Load Balancer Outbound Data Processing for South Carolina (us-east1)",
-              "cost": 1003.1612
+              "cost": 1013.8443
             },
             {
               "name": "C4 Instance Ram running in Americas",
@@ -555,23 +559,23 @@
             },
             {
               "name": "C4D Instance Core running in Americas",
-              "cost": 276.2304
+              "cost": 295.2928
             },
             {
               "name": "Other",
-              "cost": 215.1315
+              "cost": 218.7815
             },
             {
               "name": "C3 Instance Core running in Americas",
-              "cost": 194.0284
+              "cost": 196.6049
             },
             {
               "name": "C4D Instance Ram running in Americas",
-              "cost": 122.8479
+              "cost": 131.3255
             },
             {
               "name": "Network Inter Region Data Transfer Out from Americas to Americas",
-              "cost": 109.8181
+              "cost": 113.6488
             },
             {
               "name": "C3 Instance Ram running in Americas",
@@ -906,6 +910,10 @@
             {
               "date": "2026-12-11",
               "cost": 394.6706
+            },
+            {
+              "date": "2026-12-14",
+              "cost": 388.8599
             }
           ]
         },
@@ -1365,46 +1373,46 @@
         },
         {
           "name": "ci-kubernetes-e2e-gce-scale-performance-100",
-          "cost": 20374.354,
-          "gross": 37472.4097,
-          "activeDays": 229,
-          "costPerActiveDay": 88.971,
+          "cost": 20477.6213,
+          "gross": 37668.4565,
+          "activeDays": 230,
+          "costPerActiveDay": 89.0331,
           "breakdown": [
             {
               "name": "E2 Instance Core running in Americas",
-              "cost": 7407.0753
+              "cost": 7444.8354
             },
             {
               "name": "C4 Instance Core running in Americas",
-              "cost": 4090.4867
+              "cost": 4110.6317
             },
             {
               "name": "E2 Instance Ram running in Americas",
-              "cost": 3972.2664
+              "cost": 3992.5257
             },
             {
               "name": "C3 Instance Core running in Americas",
-              "cost": 1913.6451
+              "cost": 1923.6228
             },
             {
               "name": "C4 Instance Ram running in Americas",
-              "cost": 1743.3428
+              "cost": 1752.073
             },
             {
               "name": "C3 Instance Ram running in Americas",
-              "cost": 869.9615
+              "cost": 874.402
             },
             {
               "name": "Other",
-              "cost": 169.9846
+              "cost": 170.8782
             },
             {
               "name": "Network Inter Region Data Transfer Out from Americas to Americas",
-              "cost": 126.7174
+              "cost": 127.2888
             },
             {
               "name": "Network Inter Zone Data Transfer Out",
-              "cost": 77.4119
+              "cost": 77.9014
             },
             {
               "name": "Regional Internal Passthrough Network Load Balancer Outbound Data Processing for South Carolina (us-east1)",
@@ -2158,7 +2166,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 372.5931
+              "cost": 395.1199
             },
             {
               "date": "2026-11-01",
@@ -2182,7 +2190,7 @@
             },
             {
               "date": "2026-11-06",
-              "cost": 88.2403
+              "cost": 88.2402
             },
             {
               "date": "2026-11-07",
@@ -2230,7 +2238,7 @@
             },
             {
               "date": "2026-11-18",
-              "cost": 79.9968
+              "cost": 79.9967
             },
             {
               "date": "2026-11-19",
@@ -2334,7 +2342,11 @@
             },
             {
               "date": "2026-12-14",
-              "cost": 32.8242
+              "cost": 80.5533
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 33.0116
             }
           ]
         },
@@ -2531,50 +2543,50 @@
         },
         {
           "name": "ci-kubernetes-e2e-gce-scale-correctness-2000",
-          "cost": 3763.1427,
-          "gross": 6017.125,
-          "activeDays": 48,
-          "costPerActiveDay": 78.3988,
+          "cost": 3892.4477,
+          "gross": 6217.2483,
+          "activeDays": 49,
+          "costPerActiveDay": 79.4377,
           "breakdown": [
             {
               "name": "E2 Instance Core running in Americas",
-              "cost": 2286.294
+              "cost": 2364.8759
             },
             {
               "name": "E2 Instance Ram running in Americas",
-              "cost": 1226.1177
+              "cost": 1268.2655
             },
             {
               "name": "C4D Instance Core running in Americas",
-              "cost": 113.0189
+              "cost": 116.9106
             },
             {
               "name": "C4D Instance Ram running in Americas",
-              "cost": 50.2635
+              "cost": 51.9943
             },
             {
               "name": "C3 Instance Core running in Americas",
-              "cost": 30.9313
+              "cost": 31.9995
             },
             {
               "name": "Other",
-              "cost": 20.7424
+              "cost": 21.4515
             },
             {
               "name": "C3 Instance Ram running in Americas",
-              "cost": 14.0614
+              "cost": 14.547
             },
             {
               "name": "Network Inter Zone Data Transfer Out",
-              "cost": 11.0773
+              "cost": 11.4499
             },
             {
               "name": "Network Internet Data Transfer Out from Americas to Americas",
-              "cost": 6.5822
+              "cost": 6.7569
             },
             {
               "name": "Regional Internal Passthrough Network Load Balancer Outbound Data Processing for South Carolina (us-east1)",
-              "cost": 2.4235
+              "cost": 2.5661
             },
             {
               "name": "Network Inter Region Data Transfer Out from Americas to Americas",
@@ -2604,7 +2616,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 840.847
+              "cost": 900.9075
             },
             {
               "date": "2026-11-01",
@@ -2777,6 +2789,10 @@
             {
               "date": "2026-12-13",
               "cost": 52.9482
+            },
+            {
+              "date": "2026-12-14",
+              "cost": 69.2445
             }
           ]
         },
@@ -2948,46 +2964,46 @@
         },
         {
           "name": "ci-kubernetes-e2e-gce-scale-performance-100-1-36",
-          "cost": 1995.7426,
-          "gross": 3615.6659,
+          "cost": 2002.5011,
+          "gross": 3629.0287,
           "activeDays": 104,
-          "costPerActiveDay": 19.1898,
+          "costPerActiveDay": 19.2548,
           "breakdown": [
             {
               "name": "E2 Instance Core running in Americas",
-              "cost": 722.7292
+              "cost": 725.1952
             },
             {
               "name": "C4 Instance Core running in Americas",
-              "cost": 402.4254
+              "cost": 403.739
             },
             {
               "name": "E2 Instance Ram running in Americas",
-              "cost": 387.5485
+              "cost": 388.8709
             },
             {
               "name": "C3 Instance Core running in Americas",
-              "cost": 187.4376
+              "cost": 188.0853
             },
             {
               "name": "C4 Instance Ram running in Americas",
-              "cost": 171.513
+              "cost": 172.0729
             },
             {
               "name": "C3 Instance Ram running in Americas",
-              "cost": 85.2116
+              "cost": 85.506
             },
             {
               "name": "Other",
-              "cost": 16.9919
+              "cost": 17.0582
             },
             {
               "name": "Network Inter Region Data Transfer Out from Americas to Americas",
-              "cost": 14.392
+              "cost": 14.4467
             },
             {
               "name": "Network Inter Zone Data Transfer Out",
-              "cost": 6.918
+              "cost": 6.9515
             },
             {
               "name": "Regional Internal Passthrough Network Load Balancer Outbound Data Processing for South Carolina (us-east1)",
@@ -3741,7 +3757,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 33.2965
+              "cost": 35.5132
             },
             {
               "date": "2026-11-01",
@@ -3917,52 +3933,56 @@
             },
             {
               "date": "2026-12-14",
-              "cost": 2.2241
+              "cost": 4.5148
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 2.2511
             }
           ]
         },
         {
           "name": "ci-kubernetes-e2e-gce-scale-correctness-100",
-          "cost": 1758.1687,
-          "gross": 3243.8592,
-          "activeDays": 76,
-          "costPerActiveDay": 23.1338,
+          "cost": 1787.1068,
+          "gross": 3297.3346,
+          "activeDays": 77,
+          "costPerActiveDay": 23.2092,
           "breakdown": [
             {
               "name": "E2 Instance Core running in Americas",
-              "cost": 639.1375
+              "cost": 649.7638
             },
             {
               "name": "E2 Instance Ram running in Americas",
-              "cost": 342.7446
+              "cost": 348.4466
             },
             {
               "name": "C4 Instance Core running in Americas",
-              "cost": 335.9703
+              "cost": 341.4957
             },
             {
               "name": "C3 Instance Core running in Americas",
-              "cost": 184.9967
+              "cost": 187.8279
             },
             {
               "name": "C4 Instance Ram running in Americas",
-              "cost": 143.1887
+              "cost": 145.5436
             },
             {
               "name": "C3 Instance Ram running in Americas",
-              "cost": 84.1
+              "cost": 85.5562
             },
             {
               "name": "Other",
-              "cost": 11.9502
+              "cost": 12.1392
             },
             {
               "name": "Network Inter Region Data Transfer Out from Americas to Americas",
-              "cost": 11.3773
+              "cost": 11.56
             },
             {
               "name": "Network Inter Zone Data Transfer Out",
-              "cost": 4.7034
+              "cost": 4.7738
             }
           ],
           "daily": [
@@ -4092,7 +4112,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 109.4778
+              "cost": 116.3983
             },
             {
               "date": "2026-11-01",
@@ -4208,7 +4228,7 @@
             },
             {
               "date": "2026-11-29",
-              "cost": 23.0626
+              "cost": 23.0625
             },
             {
               "date": "2026-11-30",
@@ -4268,52 +4288,56 @@
             },
             {
               "date": "2026-12-14",
-              "cost": 9.0589
+              "cost": 21.3814
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 9.6952
             }
           ]
         },
         {
           "name": "ci-kubernetes-e2e-gce-scale-performance-100-1-37",
-          "cost": 1408.4645,
-          "gross": 2546.786,
+          "cost": 1417.1572,
+          "gross": 2563.9708,
           "activeDays": 114,
-          "costPerActiveDay": 12.355,
+          "costPerActiveDay": 12.4312,
           "breakdown": [
             {
               "name": "E2 Instance Core running in Americas",
-              "cost": 513.7575
+              "cost": 516.9202
             },
             {
               "name": "C4 Instance Core running in Americas",
-              "cost": 276.6309
+              "cost": 278.3283
             },
             {
               "name": "E2 Instance Ram running in Americas",
-              "cost": 275.5019
+              "cost": 277.1979
             },
             {
               "name": "C3 Instance Core running in Americas",
-              "cost": 134.2919
+              "cost": 135.1254
             },
             {
               "name": "C4 Instance Ram running in Americas",
-              "cost": 117.9005
+              "cost": 118.6239
             },
             {
               "name": "C3 Instance Ram running in Americas",
-              "cost": 61.0516
+              "cost": 61.4306
             },
             {
               "name": "Other",
-              "cost": 12.735
+              "cost": 12.8214
             },
             {
               "name": "Network Inter Region Data Transfer Out from Americas to Americas",
-              "cost": 10.7871
+              "cost": 10.8599
             },
             {
               "name": "Network Inter Zone Data Transfer Out",
-              "cost": 5.1
+              "cost": 5.1415
             },
             {
               "name": "Regional Internal Passthrough Network Load Balancer Outbound Data Processing for South Carolina (us-east1)",
@@ -4651,7 +4675,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 66.7154
+              "cost": 71.1346
             },
             {
               "date": "2026-11-01",
@@ -4695,7 +4719,7 @@
             },
             {
               "date": "2026-11-11",
-              "cost": 9.3231
+              "cost": 9.323
             },
             {
               "date": "2026-11-12",
@@ -4827,14 +4851,18 @@
             },
             {
               "date": "2026-12-14",
-              "cost": 2.1714
+              "cost": 4.2583
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 2.1867
             }
           ]
         },
         {
           "name": "pull-perf-tests-gce-master-scale-performance-100",
           "cost": 1396.5237,
-          "gross": 2555.1151,
+          "gross": 2555.115,
           "activeDays": 141,
           "costPerActiveDay": 9.9044,
           "breakdown": [
@@ -7143,46 +7171,46 @@
         },
         {
           "name": "ci-kubernetes-e2e-gce-scale-performance-100-1-38",
-          "cost": 66.5769,
-          "gross": 115.1162,
-          "activeDays": 8,
-          "costPerActiveDay": 8.3221,
+          "cost": 78.2935,
+          "gross": 135.768,
+          "activeDays": 9,
+          "costPerActiveDay": 8.6993,
           "breakdown": [
             {
               "name": "E2 Instance Core running in Americas",
-              "cost": 24.3703
+              "cost": 28.6746
             },
             {
               "name": "E2 Instance Ram running in Americas",
-              "cost": 13.0687
+              "cost": 15.3679
             },
             {
               "name": "C4 Instance Core running in Americas",
-              "cost": 13.0407
+              "cost": 15.3545
             },
             {
               "name": "C3 Instance Core running in Americas",
-              "cost": 6.4059
+              "cost": 7.5285
             },
             {
               "name": "C4 Instance Ram running in Americas",
-              "cost": 5.5578
+              "cost": 6.5439
             },
             {
               "name": "C3 Instance Ram running in Americas",
-              "cost": 2.9123
+              "cost": 3.4227
             },
             {
               "name": "Other",
-              "cost": 0.547
+              "cost": 0.6303
             },
             {
               "name": "Network Inter Region Data Transfer Out from Americas to Americas",
-              "cost": 0.3616
+              "cost": 0.4143
             },
             {
               "name": "Network Inter Zone Data Transfer Out",
-              "cost": 0.3126
+              "cost": 0.3568
             }
           ],
           "daily": [
@@ -7216,7 +7244,11 @@
             },
             {
               "date": "2026-12-14",
-              "cost": 2.1549
+              "cost": 9.3173
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 4.5542
             }
           ]
         },
@@ -7572,10 +7604,10 @@
         },
         {
           "name": "pull-kubernetes-e2e-gce-master-scale-performance-100",
-          "cost": 9.3748,
-          "gross": 12.6178,
+          "cost": 9.3752,
+          "gross": 12.6182,
           "activeDays": 3,
-          "costPerActiveDay": 3.1249,
+          "costPerActiveDay": 3.1251,
           "breakdown": [
             {
               "name": "E2 Instance Core running in Americas",
@@ -7611,7 +7643,11 @@
             },
             {
               "name": "Network Inter Zone Data Transfer Out",
-              "cost": 0.0266
+              "cost": 0.0267
+            },
+            {
+              "name": "Network Internet Data Transfer Out from Americas to Americas",
+              "cost": 0.0003
             }
           ],
           "daily": [
@@ -7626,6 +7662,10 @@
             {
               "date": "2026-06-21",
               "cost": 3.1158
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 0.0004
             }
           ]
         },
@@ -7684,55 +7724,55 @@
       "breakdown": [
         {
           "name": "E2 Instance Core running in Americas",
-          "cost": 109782.4341
+          "cost": 110214.1342
         },
         {
           "name": "E2 Instance Ram running in Americas",
-          "cost": 58863.509
+          "cost": 59094.8471
         },
         {
           "name": "C4 Instance Core running in Americas",
-          "cost": 9982.8423
+          "cost": 10013.8375
         },
         {
           "name": "C4 Instance Ram running in Americas",
-          "cost": 4254.6217
+          "cost": 4267.9762
         },
         {
           "name": "C3 Instance Core running in Americas",
-          "cost": 3992.5741
+          "cost": 4012.3752
         },
         {
           "name": "Network Inter Zone Data Transfer Out",
-          "cost": 3879.7287
+          "cost": 3892.9268
         },
         {
           "name": "Regional Internal Passthrough Network Load Balancer Outbound Data Processing for South Carolina (us-east1)",
-          "cost": 3750.4864
+          "cost": 3764.4976
         },
         {
           "name": "C4D Instance Core running in Americas",
-          "cost": 2026.3523
+          "cost": 2055.6025
         },
         {
           "name": "C3 Instance Ram running in Americas",
-          "cost": 1545.6024
+          "cost": 1553.1685
         },
         {
           "name": "Other",
-          "cost": 1198.7014
+          "cost": 1205.8681
         },
         {
           "name": "C4D Instance Ram running in Americas",
-          "cost": 901.1807
+          "cost": 914.8406
         },
         {
           "name": "Network Inter Region Data Transfer Out from Americas to Americas",
-          "cost": 551.9765
+          "cost": 557.8099
         },
         {
           "name": "Other",
-          "cost": 19.5959
+          "cost": 19.7709
         }
       ],
       "daily": [
@@ -8482,7 +8522,7 @@
         },
         {
           "date": "2026-10-31",
-          "cost": 1792.2363
+          "cost": 1888.38
         },
         {
           "date": "2026-11-01",
@@ -8506,7 +8546,7 @@
         },
         {
           "date": "2026-11-06",
-          "cost": 2556.8505
+          "cost": 2556.8504
         },
         {
           "date": "2026-11-07",
@@ -8526,7 +8566,7 @@
         },
         {
           "date": "2026-11-11",
-          "cost": 1712.8686
+          "cost": 1712.8685
         },
         {
           "date": "2026-11-12",
@@ -8554,7 +8594,7 @@
         },
         {
           "date": "2026-11-18",
-          "cost": 585.802
+          "cost": 585.8019
         },
         {
           "date": "2026-11-19",
@@ -8598,7 +8638,7 @@
         },
         {
           "date": "2026-11-29",
-          "cost": 1351.4277
+          "cost": 1351.4276
         },
         {
           "date": "2026-11-30",
@@ -8614,7 +8654,7 @@
         },
         {
           "date": "2026-12-03",
-          "cost": 1034.7821
+          "cost": 1034.7822
         },
         {
           "date": "2026-12-04",
@@ -8658,7 +8698,11 @@
         },
         {
           "date": "2026-12-14",
-          "cost": 61.2992
+          "cost": 590.9952
+        },
+        {
+          "date": "2026-12-15",
+          "cost": 192.2102
         }
       ],
       "monthly": [
@@ -8694,18 +8738,18 @@
         },
         {
           "month": "2026-10",
-          "cost": 23177.846,
-          "gross": 34966.5072
+          "cost": 23273.9897,
+          "gross": 35147.5807
         },
         {
           "month": "2026-11",
-          "cost": 24833.6607,
-          "gross": 35180.1469
+          "cost": 24833.6603,
+          "gross": 35180.1465
         },
         {
           "month": "2026-12",
-          "cost": 9171.0659,
-          "gross": 13237.6292
+          "cost": 9892.9722,
+          "gross": 14319.0661
         }
       ]
     },
@@ -8714,31 +8758,31 @@
       "groupKind": "project",
       "note": "The same spend seen through the dedicated scale projects (every project id containing \"scale\"), which covers the whole year — unlike the job label, which only exists from 2026-04-28. Net of committed-use/sustained-use discounts.",
       "currency": "USD",
-      "total": 527527.4885,
-      "totalGross": 746126.6891,
+      "total": 528909.7285,
+      "totalGross": 748181.8729,
       "groups": [
         {
           "name": "k8s-infra-e2e-boskos-scale-28",
-          "cost": 102922.1971,
-          "gross": 139764.4558,
+          "cost": 103245.2482,
+          "gross": 140292.5557,
           "activeDays": 40,
-          "costPerActiveDay": 2573.0549,
+          "costPerActiveDay": 2581.1312,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 90085.7198
+              "cost": 90296.6722
             },
             {
               "name": "Networking",
-              "cost": 10591.1585
+              "cost": 10701.0845
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 1486.7982
+              "cost": 1488.7873
             },
             {
               "name": "Cloud Storage",
-              "cost": 758.2434
+              "cost": 758.427
             },
             {
               "name": "Cloud Logging",
@@ -9964,7 +10008,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 1331.7532
+              "cost": 1426.8385
             },
             {
               "date": "2026-11-01",
@@ -10136,40 +10180,44 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 88.3986
+              "cost": 88.4003
             },
             {
               "date": "2026-12-14",
-              "cost": 0.4473
+              "cost": 0.9542
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 227.4572
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-30",
-          "cost": 94653.856,
-          "gross": 128537.5859,
+          "cost": 94759.883,
+          "gross": 128675.7571,
           "activeDays": 29,
-          "costPerActiveDay": 3263.9261,
+          "costPerActiveDay": 3267.5822,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 82676.1507
+              "cost": 82750.3254
             },
             {
               "name": "Networking",
-              "cost": 9704.7736
+              "cost": 9735.5062
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 1441.7245
+              "cost": 1442.4429
             },
             {
               "name": "Cloud Storage",
-              "cost": 771.0569
+              "cost": 771.2569
             },
             {
               "name": "Artifact Registry",
-              "cost": 59.9629
+              "cost": 60.1642
             },
             {
               "name": "Cloud Logging",
@@ -11395,7 +11443,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 6.3945
+              "cost": 6.7852
             },
             {
               "date": "2026-11-01",
@@ -11571,36 +11619,40 @@
             },
             {
               "date": "2026-12-14",
-              "cost": 0.3918
+              "cost": 105.4993
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 0.5288
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-scale-5k-project",
-          "cost": 84777.3773,
-          "gross": 114131.5249,
-          "activeDays": 178,
-          "costPerActiveDay": 476.2774,
+          "cost": 85268.9547,
+          "gross": 114802.0074,
+          "activeDays": 179,
+          "costPerActiveDay": 476.3629,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 73880.5198
+              "cost": 74280.7305
             },
             {
               "name": "Networking",
-              "cost": 8759.9455
+              "cost": 8849.1761
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 1347.1716
+              "cost": 1349.1535
             },
             {
               "name": "Cloud Storage",
-              "cost": 783.4005
+              "cost": 783.5336
             },
             {
               "name": "Artifact Registry",
-              "cost": 6.1454
+              "cost": 6.1665
             },
             {
               "name": "Cloud Logging",
@@ -12826,7 +12878,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 476.3333
+              "cost": 476.8151
             },
             {
               "date": "2026-11-01",
@@ -13002,32 +13054,36 @@
             },
             {
               "date": "2026-12-14",
-              "cost": 0.6085
+              "cost": 490.5717
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 1.1324
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-29",
-          "cost": 82136.8894,
-          "gross": 110764.4968,
+          "cost": 82152.0464,
+          "gross": 110779.6658,
           "activeDays": 192,
-          "costPerActiveDay": 427.7963,
+          "costPerActiveDay": 427.8752,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 71310.77
+              "cost": 71311.8147
             },
             {
               "name": "Networking",
-              "cost": 8585.6475
+              "cost": 8585.6478
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 1266.0015
+              "cost": 1266.1177
             },
             {
               "name": "Cloud Storage",
-              "cost": 974.3512
+              "cost": 988.347
             },
             {
               "name": "Cloud Logging",
@@ -14253,7 +14309,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 5.6312
+              "cost": 5.9932
             },
             {
               "date": "2026-11-01",
@@ -14429,32 +14485,36 @@
             },
             {
               "date": "2026-12-14",
-              "cost": 58.8661
+              "cost": 73.3276
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 0.3335
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-15",
-          "cost": 7348.1012,
-          "gross": 11453.5117,
+          "cost": 7365.752,
+          "gross": 11481.5506,
           "activeDays": 8,
-          "costPerActiveDay": 918.5127,
+          "costPerActiveDay": 920.719,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 6216.3613
+              "cost": 6228.9504
             },
             {
               "name": "Networking",
-              "cost": 796.6457
+              "cost": 801.3998
             },
             {
               "name": "Cloud Storage",
-              "cost": 228.7769
+              "cost": 228.9348
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 106.1394
+              "cost": 106.2891
             },
             {
               "name": "Artifact Registry",
@@ -15684,7 +15744,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 70.4785
+              "cost": 74.9777
             },
             {
               "date": "2026-11-01",
@@ -15856,36 +15916,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 14.9447
+              "cost": 14.9455
             },
             {
               "date": "2026-12-14",
-              "cost": 8.7814
+              "cost": 17.1395
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 4.7927
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-13",
-          "cost": 7128.8093,
-          "gross": 11107.2762,
+          "cost": 7144.9063,
+          "gross": 11132.0343,
           "activeDays": 8,
-          "costPerActiveDay": 891.1012,
+          "costPerActiveDay": 893.1133,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 6000.3789
+              "cost": 6010.8373
             },
             {
               "name": "Networking",
-              "cost": 773.5893
+              "cost": 778.3058
             },
             {
               "name": "Cloud Storage",
-              "cost": 243.3769
+              "cost": 244.153
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 111.2885
+              "cost": 111.4345
             },
             {
               "name": "Artifact Registry",
@@ -17115,7 +17179,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 70.1719
+              "cost": 74.661
             },
             {
               "date": "2026-11-01",
@@ -17291,32 +17355,36 @@
             },
             {
               "date": "2026-12-14",
-              "cost": 11.9284
+              "cost": 18.9763
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 4.56
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-24",
-          "cost": 7035.8179,
-          "gross": 11273.8781,
+          "cost": 7052.6175,
+          "gross": 11300.8646,
           "activeDays": 10,
-          "costPerActiveDay": 703.5818,
+          "costPerActiveDay": 705.2618,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 5813.3009
+              "cost": 5825.0766
             },
             {
               "name": "Networking",
-              "cost": 845.3674
+              "cost": 850.0639
             },
             {
               "name": "Cloud Storage",
-              "cost": 260.7867
+              "cost": 260.9896
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 116.191
+              "cost": 116.3155
             },
             {
               "name": "Artifact Registry",
@@ -18546,7 +18614,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 68.0782
+              "cost": 72.5499
             },
             {
               "date": "2026-11-01",
@@ -18722,32 +18790,36 @@
             },
             {
               "date": "2026-12-14",
-              "cost": 5.7764
+              "cost": 12.3964
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 5.7079
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-23",
-          "cost": 6885.3572,
-          "gross": 10913.02,
+          "cost": 6904.7921,
+          "gross": 10945.8553,
           "activeDays": 15,
-          "costPerActiveDay": 459.0238,
+          "costPerActiveDay": 460.3195,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 5627.7952
+              "cost": 5643.113
             },
             {
               "name": "Networking",
-              "cost": 877.5216
+              "cost": 880.6555
             },
             {
               "name": "Cloud Storage",
-              "cost": 266.6413
+              "cost": 267.5165
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 113.2434
+              "cost": 113.3514
             },
             {
               "name": "Artifact Registry",
@@ -19977,7 +20049,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 85.8881
+              "cost": 91.307
             },
             {
               "date": "2026-11-01",
@@ -19985,7 +20057,7 @@
             },
             {
               "date": "2026-11-02",
-              "cost": 15.3216
+              "cost": 15.3215
             },
             {
               "date": "2026-11-03",
@@ -20149,36 +20221,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 7.8633
+              "cost": 7.8771
             },
             {
               "date": "2026-12-14",
-              "cost": 8.5634
+              "cost": 13.6676
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 8.8981
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-16",
-          "cost": 6875.675,
-          "gross": 10585.4162,
-          "activeDays": 303,
-          "costPerActiveDay": 22.692,
+          "cost": 6894.3271,
+          "gross": 10614.462,
+          "activeDays": 304,
+          "costPerActiveDay": 22.6787,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 5755.1555
+              "cost": 5768.6745
             },
             {
               "name": "Networking",
-              "cost": 765.5693
+              "cost": 770.3511
             },
             {
               "name": "Cloud Storage",
-              "cost": 246.6102
+              "cost": 246.8152
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 108.1788
+              "cost": 108.3251
             },
             {
               "name": "Artifact Registry",
@@ -21408,7 +21484,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 50.2886
+              "cost": 52.9507
             },
             {
               "date": "2026-11-01",
@@ -21540,7 +21616,7 @@
             },
             {
               "date": "2026-12-03",
-              "cost": 11.4664
+              "cost": 11.4663
             },
             {
               "date": "2026-12-04",
@@ -21580,36 +21656,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 12.7039
+              "cost": 12.7177
             },
             {
               "date": "2026-12-14",
-              "cost": 7.1377
+              "cost": 15.6715
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 7.4425
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-07",
-          "cost": 6789.3173,
-          "gross": 10460.2789,
-          "activeDays": 260,
-          "costPerActiveDay": 26.1128,
+          "cost": 6807.6522,
+          "gross": 10489.8234,
+          "activeDays": 261,
+          "costPerActiveDay": 26.083,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 5594.142
+              "cost": 5607.3545
             },
             {
               "name": "Networking",
-              "cost": 837.3554
+              "cost": 842.1625
             },
             {
               "name": "Cloud Storage",
-              "cost": 239.9869
+              "cost": 240.1618
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 117.6578
+              "cost": 117.7982
             },
             {
               "name": "Artifact Registry",
@@ -22839,7 +22919,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 29.3571
+              "cost": 31.1038
             },
             {
               "date": "2026-11-01",
@@ -23007,40 +23087,44 @@
             },
             {
               "date": "2026-12-12",
-              "cost": 8.4393
+              "cost": 8.4392
             },
             {
               "date": "2026-12-13",
-              "cost": 13.0334
+              "cost": 13.0342
             },
             {
               "date": "2026-12-14",
-              "cost": 8.3986
+              "cost": 14.8299
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 10.1562
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-01",
-          "cost": 6620.2043,
-          "gross": 10236.923,
-          "activeDays": 252,
-          "costPerActiveDay": 26.2707,
+          "cost": 6634.9551,
+          "gross": 10259.9385,
+          "activeDays": 253,
+          "costPerActiveDay": 26.2251,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 5373.7226
+              "cost": 5384.3047
             },
             {
               "name": "Networking",
-              "cost": 872.9378
+              "cost": 876.1261
             },
             {
               "name": "Cloud Storage",
-              "cost": 253.1901
+              "cost": 254.0326
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 120.1897
+              "cost": 120.3276
             },
             {
               "name": "Artifact Registry",
@@ -24270,7 +24354,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 95.2564
+              "cost": 101.4201
             },
             {
               "date": "2026-11-01",
@@ -24442,36 +24526,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 17.8124
+              "cost": 17.8132
             },
             {
               "date": "2026-12-14",
-              "cost": 8.6542
+              "cost": 12.6607
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 4.5798
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-19",
-          "cost": 6600.4539,
-          "gross": 10616.2728,
+          "cost": 6619.2617,
+          "gross": 10644.3813,
           "activeDays": 8,
-          "costPerActiveDay": 825.0567,
+          "costPerActiveDay": 827.4077,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 5408.0086
+              "cost": 5421.6833
             },
             {
               "name": "Networking",
-              "cost": 838.2193
+              "cost": 843.0178
             },
             {
               "name": "Cloud Storage",
-              "cost": 236.8556
+              "cost": 237.0326
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 117.2035
+              "cost": 117.3611
             },
             {
               "name": "Artifact Registry",
@@ -25701,7 +25789,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 75.2407
+              "cost": 79.8706
             },
             {
               "date": "2026-11-01",
@@ -25769,7 +25857,7 @@
             },
             {
               "date": "2026-11-17",
-              "cost": 14.4478
+              "cost": 14.4477
             },
             {
               "date": "2026-11-18",
@@ -25849,7 +25937,7 @@
             },
             {
               "date": "2026-12-07",
-              "cost": 17.8053
+              "cost": 17.8052
             },
             {
               "date": "2026-12-08",
@@ -25873,36 +25961,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 12.4898
+              "cost": 12.4905
             },
             {
               "date": "2026-12-14",
-              "cost": 6.2828
+              "cost": 15.9283
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 4.5319
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-18",
-          "cost": 6333.604,
-          "gross": 9997.4685,
-          "activeDays": 298,
-          "costPerActiveDay": 21.2537,
+          "cost": 6347.0163,
+          "gross": 10018.6506,
+          "activeDays": 299,
+          "costPerActiveDay": 21.2275,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 5178.564
+              "cost": 5188.4994
             },
             {
               "name": "Networking",
-              "cost": 807.2654
+              "cost": 810.4151
             },
             {
               "name": "Cloud Storage",
-              "cost": 234.7291
+              "cost": 234.9378
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 112.8706
+              "cost": 112.9891
             },
             {
               "name": "Artifact Registry",
@@ -27132,7 +27224,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 26.9777
+              "cost": 28.3939
             },
             {
               "date": "2026-11-01",
@@ -27304,36 +27396,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 10.3686
+              "cost": 10.3694
             },
             {
               "date": "2026-12-14",
-              "cost": 7.2879
+              "cost": 13.1059
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 6.1773
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-25",
-          "cost": 6186.7372,
-          "gross": 9658.0175,
+          "cost": 6202.2596,
+          "gross": 9681.0378,
           "activeDays": 321,
-          "costPerActiveDay": 19.2733,
+          "costPerActiveDay": 19.3217,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4976.9716
+              "cost": 4987.4463
             },
             {
               "name": "Networking",
-              "cost": 831.8176
+              "cost": 836.5588
             },
             {
               "name": "Cloud Storage",
-              "cost": 256.2384
+              "cost": 256.3821
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 121.5446
+              "cost": 121.7074
             },
             {
               "name": "Artifact Registry",
@@ -28563,7 +28659,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 73.1058
+              "cost": 77.6426
             },
             {
               "date": "2026-11-01",
@@ -28735,36 +28831,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 18.6232
+              "cost": 18.624
             },
             {
               "date": "2026-12-14",
-              "cost": 8.7516
+              "cost": 15.0229
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 4.7135
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-06",
-          "cost": 6179.1804,
-          "gross": 9582.5802,
+          "cost": 6196.4286,
+          "gross": 9611.0739,
           "activeDays": 283,
-          "costPerActiveDay": 21.8346,
+          "costPerActiveDay": 21.8955,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4995.544
+              "cost": 5007.6913
             },
             {
               "name": "Networking",
-              "cost": 826.4224
+              "cost": 831.1386
             },
             {
               "name": "Cloud Storage",
-              "cost": 241.0787
+              "cost": 241.3141
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 115.9695
+              "cost": 116.1188
             },
             {
               "name": "Artifact Registry",
@@ -29994,7 +30094,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 69.3436
+              "cost": 73.8365
             },
             {
               "date": "2026-11-01",
@@ -30166,36 +30266,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 11.9588
+              "cost": 11.9726
             },
             {
               "date": "2026-12-14",
-              "cost": 3.6958
+              "cost": 10.0058
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 6.4315
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-09",
-          "cost": 6165.5809,
-          "gross": 9459.8267,
-          "activeDays": 313,
-          "costPerActiveDay": 19.6983,
+          "cost": 6184.9604,
+          "gross": 9492.0699,
+          "activeDays": 314,
+          "costPerActiveDay": 19.6973,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 5027.8348
+              "cost": 5042.1413
             },
             {
               "name": "Networking",
-              "cost": 789.9251
+              "cost": 794.6978
             },
             {
               "name": "Cloud Storage",
-              "cost": 235.1393
+              "cost": 235.309
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 112.5099
+              "cost": 112.6405
             },
             {
               "name": "Artifact Registry",
@@ -31425,7 +31529,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 72.6197
+              "cost": 77.1386
             },
             {
               "date": "2026-11-01",
@@ -31597,36 +31701,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 13.4319
+              "cost": 13.432
             },
             {
               "date": "2026-12-14",
-              "cost": 7.3735
+              "cost": 17.4126
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 4.8214
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-21",
-          "cost": 6162.8382,
-          "gross": 9571.3823,
-          "activeDays": 315,
-          "costPerActiveDay": 19.5646,
+          "cost": 6181.0343,
+          "gross": 9599.805,
+          "activeDays": 316,
+          "costPerActiveDay": 19.5602,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4972.5995
+              "cost": 4985.1469
             },
             {
               "name": "Networking",
-              "cost": 821.4336
+              "cost": 826.1371
             },
             {
               "name": "Cloud Storage",
-              "cost": 252.1082
+              "cost": 252.9142
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 116.5311
+              "cost": 116.6703
             },
             {
               "name": "Artifact Registry",
@@ -32856,7 +32964,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 84.0034
+              "cost": 89.2802
             },
             {
               "date": "2026-11-01",
@@ -33028,36 +33136,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 17.7476
+              "cost": 17.7484
             },
             {
               "date": "2026-12-14",
-              "cost": 8.1495
+              "cost": 17.0692
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 3.9988
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-08",
-          "cost": 6151.9201,
-          "gross": 9445.0634,
+          "cost": 6169.3993,
+          "gross": 9473.1228,
           "activeDays": 302,
-          "costPerActiveDay": 20.3706,
+          "costPerActiveDay": 20.4285,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4899.8856
+              "cost": 4912.3091
             },
             {
               "name": "Networking",
-              "cost": 880.8275
+              "cost": 885.5624
             },
             {
               "name": "Cloud Storage",
-              "cost": 255.0042
+              "cost": 255.1674
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 116.0361
+              "cost": 116.1937
             },
             {
               "name": "Artifact Registry",
@@ -34287,7 +34399,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 16.5618
+              "cost": 17.0034
             },
             {
               "date": "2026-11-01",
@@ -34459,36 +34571,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 13.322
+              "cost": 13.3358
             },
             {
               "date": "2026-12-14",
-              "cost": 10.5612
+              "cost": 19.445
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 8.14
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-20",
-          "cost": 6102.0743,
-          "gross": 9397.0515,
-          "activeDays": 307,
-          "costPerActiveDay": 19.8765,
+          "cost": 6115.0509,
+          "gross": 9417.6263,
+          "activeDays": 308,
+          "costPerActiveDay": 19.8541,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4899.6425
+              "cost": 4909.1546
             },
             {
               "name": "Networking",
-              "cost": 851.1083
+              "cost": 854.2769
             },
             {
               "name": "Cloud Storage",
-              "cost": 242.8973
+              "cost": 243.0568
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 108.2629
+              "cost": 108.3993
             },
             {
               "name": "Artifact Registry",
@@ -35718,7 +35834,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 71.4552
+              "cost": 75.8672
             },
             {
               "date": "2026-11-01",
@@ -35866,7 +35982,7 @@
             },
             {
               "date": "2026-12-07",
-              "cost": 16.9318
+              "cost": 16.9317
             },
             {
               "date": "2026-12-08",
@@ -35890,36 +36006,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 11.7681
+              "cost": 11.782
             },
             {
               "date": "2026-12-14",
-              "cost": 8.7567
+              "cost": 15.0725
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 2.235
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-04",
-          "cost": 6092.3678,
-          "gross": 9335.5104,
-          "activeDays": 210,
-          "costPerActiveDay": 29.0113,
+          "cost": 6112.1031,
+          "gross": 9363.5434,
+          "activeDays": 211,
+          "costPerActiveDay": 28.9673,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4915.2199
+              "cost": 4929.196
             },
             {
               "name": "Networking",
-              "cost": 820.096
+              "cost": 824.7929
             },
             {
               "name": "Cloud Storage",
-              "cost": 240.8304
+              "cost": 241.7476
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 116.0491
+              "cost": 116.1942
             },
             {
               "name": "Artifact Registry",
@@ -37149,7 +37269,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 68.64
+              "cost": 73.0887
             },
             {
               "date": "2026-11-01",
@@ -37169,7 +37289,7 @@
             },
             {
               "date": "2026-11-05",
-              "cost": 15.0729
+              "cost": 15.0728
             },
             {
               "date": "2026-11-06",
@@ -37321,36 +37441,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 15.2676
+              "cost": 15.2683
             },
             {
               "date": "2026-12-14",
-              "cost": 8.3304
+              "cost": 16.4999
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 7.1165
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-27",
-          "cost": 6088.9151,
-          "gross": 9344.6826,
-          "activeDays": 301,
-          "costPerActiveDay": 20.229,
+          "cost": 6108.0523,
+          "gross": 9376.0036,
+          "activeDays": 302,
+          "costPerActiveDay": 20.2253,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4872.4105
+              "cost": 4885.4262
             },
             {
               "name": "Networking",
-              "cost": 858.6609
+              "cost": 863.7996
             },
             {
               "name": "Cloud Storage",
-              "cost": 246.9936
+              "cost": 247.8106
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 110.6919
+              "cost": 110.8577
             },
             {
               "name": "Artifact Registry",
@@ -38580,7 +38704,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 72.5837
+              "cost": 77.0166
             },
             {
               "date": "2026-11-01",
@@ -38652,11 +38776,11 @@
             },
             {
               "date": "2026-11-18",
-              "cost": 10.0663
+              "cost": 10.0664
             },
             {
               "date": "2026-11-19",
-              "cost": 13.4039
+              "cost": 13.4038
             },
             {
               "date": "2026-11-20",
@@ -38756,32 +38880,36 @@
             },
             {
               "date": "2026-12-14",
-              "cost": 8.9228
+              "cost": 14.2992
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 9.3279
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-14",
-          "cost": 5999.6196,
-          "gross": 9275.8266,
-          "activeDays": 256,
-          "costPerActiveDay": 23.436,
+          "cost": 6022.1773,
+          "gross": 9308.8113,
+          "activeDays": 257,
+          "costPerActiveDay": 23.4326,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4768.8122
+              "cost": 4783.4785
             },
             {
               "name": "Networking",
-              "cost": 876.1758
+              "cost": 882.4535
             },
             {
               "name": "Cloud Storage",
-              "cost": 239.7343
+              "cost": 241.2026
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 114.7089
+              "cost": 114.8543
             },
             {
               "name": "Artifact Registry",
@@ -40011,7 +40139,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 74.6205
+              "cost": 79.1193
             },
             {
               "date": "2026-11-01",
@@ -40183,36 +40311,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 15.1848
+              "cost": 15.1855
             },
             {
               "date": "2026-12-14",
-              "cost": 9.9134
+              "cost": 20.5234
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 7.4482
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-22",
-          "cost": 5955.7618,
-          "gross": 9256.991,
-          "activeDays": 299,
-          "costPerActiveDay": 19.9189,
+          "cost": 5974.8049,
+          "gross": 9287.5679,
+          "activeDays": 300,
+          "costPerActiveDay": 19.916,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4820.8421
+              "cost": 4834.8206
             },
             {
               "name": "Networking",
-              "cost": 786.169
+              "cost": 790.8963
             },
             {
               "name": "Cloud Storage",
-              "cost": 242.9917
+              "cost": 243.1881
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 105.5878
+              "cost": 105.7287
             },
             {
               "name": "Artifact Registry",
@@ -41442,7 +41574,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 34.9814
+              "cost": 36.7031
             },
             {
               "date": "2026-11-01",
@@ -41614,36 +41746,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 16.348
+              "cost": 16.3488
             },
             {
               "date": "2026-12-14",
-              "cost": 6.2889
+              "cost": 15.3206
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 8.2889
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-10",
-          "cost": 5839.997,
-          "gross": 8911.461,
-          "activeDays": 315,
-          "costPerActiveDay": 18.5397,
+          "cost": 5861.7559,
+          "gross": 8944.7849,
+          "activeDays": 316,
+          "costPerActiveDay": 18.5499,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4618.8469
+              "cost": 4633.7947
             },
             {
               "name": "Networking",
-              "cost": 825.4129
+              "cost": 831.8514
             },
             {
               "name": "Cloud Storage",
-              "cost": 273.8814
+              "cost": 274.0634
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 121.6962
+              "cost": 121.8868
             },
             {
               "name": "Artifact Registry",
@@ -42873,7 +43009,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 94.024
+              "cost": 99.9061
             },
             {
               "date": "2026-11-01",
@@ -43045,36 +43181,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 13.5153
+              "cost": 13.5429
             },
             {
               "date": "2026-12-14",
-              "cost": 6.1281
+              "cost": 17.3663
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 4.611
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-26",
-          "cost": 5828.9998,
-          "gross": 9110.9757,
-          "activeDays": 315,
-          "costPerActiveDay": 18.5048,
+          "cost": 5845.3769,
+          "gross": 9137.7511,
+          "activeDays": 316,
+          "costPerActiveDay": 18.498,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4665.8452
+              "cost": 4678.0647
             },
             {
               "name": "Networking",
-              "cost": 814.3253
+              "cost": 817.4811
             },
             {
               "name": "Cloud Storage",
-              "cost": 234.9594
+              "cost": 235.8396
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 113.6949
+              "cost": 113.8165
             },
             {
               "name": "Artifact Registry",
@@ -44304,7 +44444,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 70.769
+              "cost": 75.1551
             },
             {
               "date": "2026-11-01",
@@ -44476,36 +44616,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 16.0034
+              "cost": 16.0172
             },
             {
               "date": "2026-12-14",
-              "cost": 8.6518
+              "cost": 13.3389
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 7.2901
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-02",
-          "cost": 5774.0275,
-          "gross": 8886.6908,
-          "activeDays": 302,
-          "costPerActiveDay": 19.1193,
+          "cost": 5792.6162,
+          "gross": 8914.2068,
+          "activeDays": 303,
+          "costPerActiveDay": 19.1175,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4584.2141
+              "cost": 4596.1495
             },
             {
               "name": "Networking",
-              "cost": 818.2445
+              "cost": 824.5692
             },
             {
               "name": "Cloud Storage",
-              "cost": 257.6645
+              "cost": 257.8096
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 113.7396
+              "cost": 113.9231
             },
             {
               "name": "Artifact Registry",
@@ -45735,7 +45879,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 71.8309
+              "cost": 76.3021
             },
             {
               "date": "2026-11-01",
@@ -45907,36 +46051,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 18.0868
+              "cost": 18.0878
             },
             {
               "date": "2026-12-14",
-              "cost": 6.2388
+              "cost": 15.7353
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 4.62
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-17",
-          "cost": 5761.9003,
-          "gross": 8822.9117,
-          "activeDays": 303,
-          "costPerActiveDay": 19.0162,
+          "cost": 5777.3137,
+          "gross": 8847.9283,
+          "activeDays": 304,
+          "costPerActiveDay": 19.0043,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4611.3074
+              "cost": 4622.2711
             },
             {
               "name": "Networking",
-              "cost": 786.9756
+              "cost": 790.4823
             },
             {
               "name": "Cloud Storage",
-              "cost": 250.216
+              "cost": 251.0207
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 113.2463
+              "cost": 113.3846
             },
             {
               "name": "Artifact Registry",
@@ -47166,7 +47314,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 64.0608
+              "cost": 68.1688
             },
             {
               "date": "2026-11-01",
@@ -47314,7 +47462,7 @@
             },
             {
               "date": "2026-12-07",
-              "cost": 12.4787
+              "cost": 12.4786
             },
             {
               "date": "2026-12-08",
@@ -47338,36 +47486,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 13.2899
+              "cost": 13.2903
             },
             {
               "date": "2026-12-14",
-              "cost": 9.169
+              "cost": 17.2899
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 3.1842
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-05",
-          "cost": 5746.6539,
-          "gross": 8919.5739,
-          "activeDays": 311,
-          "costPerActiveDay": 18.478,
+          "cost": 5765.1686,
+          "gross": 8949.7422,
+          "activeDays": 312,
+          "costPerActiveDay": 18.4781,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4577.381
+              "cost": 4592.38
             },
             {
               "name": "Networking",
-              "cost": 816.8143
+              "cost": 820.0194
             },
             {
               "name": "Cloud Storage",
-              "cost": 242.1844
+              "cost": 242.3716
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 110.1195
+              "cost": 110.2429
             },
             {
               "name": "Artifact Registry",
@@ -48597,7 +48749,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 34.2115
+              "cost": 36.1675
             },
             {
               "date": "2026-11-01",
@@ -48701,7 +48853,7 @@
             },
             {
               "date": "2026-11-26",
-              "cost": 16.6219
+              "cost": 16.6218
             },
             {
               "date": "2026-11-27",
@@ -48769,24 +48921,28 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 14.4712
+              "cost": 14.4988
             },
             {
               "date": "2026-12-14",
-              "cost": 8.4869
+              "cost": 17.1661
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 7.852
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-03",
-          "cost": 5710.2327,
-          "gross": 8702.0697,
+          "cost": 5718.4749,
+          "gross": 8715.2357,
           "activeDays": 299,
-          "costPerActiveDay": 19.0978,
+          "costPerActiveDay": 19.1253,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4505.1142
+              "cost": 4513.0768
             },
             {
               "name": "Networking",
@@ -48794,11 +48950,11 @@
             },
             {
               "name": "Cloud Storage",
-              "cost": 257.7069
+              "cost": 257.9149
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 109.3623
+              "cost": 109.4339
             },
             {
               "name": "Artifact Registry",
@@ -50028,7 +50184,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 26.2249
+              "cost": 27.6864
             },
             {
               "date": "2026-11-01",
@@ -50088,7 +50244,7 @@
             },
             {
               "date": "2026-11-15",
-              "cost": 15.2281
+              "cost": 15.228
             },
             {
               "date": "2026-11-16",
@@ -50200,36 +50356,40 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 17.4298
+              "cost": 17.4306
             },
             {
               "date": "2026-12-14",
-              "cost": 2.6087
+              "cost": 7.2302
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 2.1585
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-11",
-          "cost": 5613.4461,
-          "gross": 8544.3894,
-          "activeDays": 319,
-          "costPerActiveDay": 17.597,
+          "cost": 5625.6338,
+          "gross": 8564.3102,
+          "activeDays": 320,
+          "costPerActiveDay": 17.5801,
           "breakdown": [
             {
               "name": "Compute Engine",
-              "cost": 4427.5055
+              "cost": 4437.1201
             },
             {
               "name": "Networking",
-              "cost": 822.0759
+              "cost": 823.6879
             },
             {
               "name": "Cloud Storage",
-              "cost": 247.362
+              "cost": 248.2264
             },
             {
               "name": "Cloud Monitoring",
-              "cost": 116.3328
+              "cost": 116.4295
             },
             {
               "name": "Artifact Registry",
@@ -51459,7 +51619,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 36.4346
+              "cost": 38.3999
             },
             {
               "date": "2026-11-01",
@@ -51631,28 +51791,32 @@
             },
             {
               "date": "2026-12-13",
-              "cost": 13.4383
+              "cost": 13.4387
             },
             {
               "date": "2026-12-14",
-              "cost": 8.6328
+              "cost": 12.5724
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 6.2824
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-scale-project",
-          "cost": 35.9514,
-          "gross": 35.9514,
+          "cost": 36.0414,
+          "gross": 36.0414,
           "activeDays": 209,
-          "costPerActiveDay": 0.172,
+          "costPerActiveDay": 0.1724,
           "breakdown": [
             {
               "name": "Cloud Monitoring",
-              "cost": 24.2725
+              "cost": 24.3139
             },
             {
               "name": "Cloud Storage",
-              "cost": 11.6789
+              "cost": 11.7275
             }
           ],
           "daily": [
@@ -52874,7 +53038,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 0.5027
+              "cost": 0.5369
             },
             {
               "date": "2026-11-01",
@@ -53050,20 +53214,24 @@
             },
             {
               "date": "2026-12-14",
-              "cost": 0.0164
+              "cost": 0.0557
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 0.0165
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-12",
-          "cost": 23.6245,
-          "gross": 23.6245,
+          "cost": 23.6638,
+          "gross": 23.6638,
           "activeDays": 243,
-          "costPerActiveDay": 0.0972,
+          "costPerActiveDay": 0.0974,
           "breakdown": [
             {
               "name": "Cloud Monitoring",
-              "cost": 22.5327
+              "cost": 22.572
             },
             {
               "name": "Cloud Storage",
@@ -54289,7 +54457,7 @@
             },
             {
               "date": "2026-10-31",
-              "cost": 0.1531
+              "cost": 0.1624
             },
             {
               "date": "2026-11-01",
@@ -54465,6 +54633,10 @@
             },
             {
               "date": "2026-12-14",
+              "cost": 0.03
+            },
+            {
+              "date": "2026-12-15",
               "cost": 0.0157
             }
           ]
@@ -54473,23 +54645,23 @@
       "breakdown": [
         {
           "name": "Compute Engine",
-          "cost": 450060.5663
+          "cost": 451067.7042
         },
         {
           "name": "Networking",
-          "cost": 59120.3676
+          "cost": 59460.204
         },
         {
           "name": "Cloud Storage",
-          "cost": 9727.7671
+          "cost": 9754.2964
         },
         {
           "name": "Cloud Monitoring",
-          "cost": 8547.5471
+          "cost": 8556.0611
         },
         {
           "name": "Artifact Registry",
-          "cost": 69.7227
+          "cost": 69.9451
         },
         {
           "name": "Cloud Logging",
@@ -55715,7 +55887,7 @@
         },
         {
           "date": "2026-10-31",
-          "cost": 3427.976
+          "cost": 3622.8481
         },
         {
           "date": "2026-11-01",
@@ -55723,7 +55895,7 @@
         },
         {
           "date": "2026-11-02",
-          "cost": 518.9899
+          "cost": 518.9898
         },
         {
           "date": "2026-11-03",
@@ -55735,7 +55907,7 @@
         },
         {
           "date": "2026-11-05",
-          "cost": 1424.011
+          "cost": 1424.0109
         },
         {
           "date": "2026-11-06",
@@ -55775,7 +55947,7 @@
         },
         {
           "date": "2026-11-15",
-          "cost": 956.94
+          "cost": 956.9399
         },
         {
           "date": "2026-11-16",
@@ -55783,15 +55955,15 @@
         },
         {
           "date": "2026-11-17",
-          "cost": 947.7129
+          "cost": 947.7128
         },
         {
           "date": "2026-11-18",
-          "cost": 978.3837
+          "cost": 978.3838
         },
         {
           "date": "2026-11-19",
-          "cost": 1840.065
+          "cost": 1840.0649
         },
         {
           "date": "2026-11-20",
@@ -55819,7 +55991,7 @@
         },
         {
           "date": "2026-11-26",
-          "cost": 517.4257
+          "cost": 517.4256
         },
         {
           "date": "2026-11-27",
@@ -55847,7 +56019,7 @@
         },
         {
           "date": "2026-12-03",
-          "cost": 1504.0083
+          "cost": 1504.0082
         },
         {
           "date": "2026-12-04",
@@ -55863,7 +56035,7 @@
         },
         {
           "date": "2026-12-07",
-          "cost": 1434.6189
+          "cost": 1434.6186
         },
         {
           "date": "2026-12-08",
@@ -55883,15 +56055,19 @@
         },
         {
           "date": "2026-12-12",
-          "cost": 566.8608
+          "cost": 566.8607
         },
         {
           "date": "2026-12-13",
-          "cost": 926.5639
+          "cost": 926.7141
         },
         {
           "date": "2026-12-14",
-          "cost": 263.8165
+          "cost": 1066.1848
+        },
+        {
+          "date": "2026-12-15",
+          "cost": 384.8504
         }
       ],
       "monthly": [
@@ -55947,18 +56123,18 @@
         },
         {
           "month": "2026-10",
-          "cost": 38480.9182,
-          "gross": 57011.4864
+          "cost": 38675.7903,
+          "gross": 57326.8174
         },
         {
           "month": "2026-11",
-          "cost": 37938.2737,
-          "gross": 53937.4413
+          "cost": 37938.2732,
+          "gross": 53937.4409
         },
         {
           "month": "2026-12",
-          "cost": 14946.0353,
-          "gross": 21299.4057
+          "cost": 16133.4037,
+          "gross": 23039.2589
         }
       ]
     },
@@ -55967,47 +56143,47 @@
       "groupKind": "account",
       "note": "AWS has no activated `prow.k8s.io/job` cost allocation tag, so this is the spend of the dedicated scale boskos accounts (UnblendedCost, refunds/credits excluded). These accounts are credit funded — the figure is consumption at list price, not cash out.",
       "currency": "USD",
-      "total": 248560.171,
-      "totalGross": 248560.171,
+      "total": 250653.6176,
+      "totalGross": 250653.6176,
       "groups": [
         {
           "name": "k8s-infra-e2e-boskos-scale-001",
-          "cost": 248211.2239,
-          "gross": 248211.2239,
-          "activeDays": 345,
-          "costPerActiveDay": 719.4528,
+          "cost": 250304.5637,
+          "gross": 250304.5637,
+          "activeDays": 346,
+          "costPerActiveDay": 723.4236,
           "breakdown": [
             {
               "name": "USE2-BoxUsage:t3a.medium",
-              "cost": 151450.5493
+              "cost": 152578.6161
             },
             {
               "name": "USE2-PublicIPv4:InUseAddress",
-              "cost": 23266.2436
+              "cost": 23457.7492
             },
             {
               "name": "USE2-BoxUsage:t3.medium",
-              "cost": 21403.5855
+              "cost": 21723.5921
             },
             {
               "name": "Dollar",
-              "cost": 11758.4204
+              "cost": 11882.4848
             },
             {
               "name": "USE2-EBS:VolumeUsage.gp3",
-              "cost": 10195.8411
+              "cost": 10266.0125
             },
             {
               "name": "USE2-DataTransfer-Regional-Bytes",
-              "cost": 8928.0832
+              "cost": 8998.4272
             },
             {
               "name": "USE2-EBS:VolumeP-IOPS.io2",
-              "cost": 5878.4985
+              "cost": 5929.0909
             },
             {
               "name": "Other",
-              "cost": 3855.4828
+              "cost": 3930.6459
             },
             {
               "name": "USE2-CPUCredits:t3a",
@@ -56019,15 +56195,15 @@
             },
             {
               "name": "USE2-BoxUsage:c8a.24xlarge",
-              "cost": 1460.1757
+              "cost": 1505.1431
             },
             {
               "name": "USE2-BoxUsage:c8a.8xlarge",
-              "cost": 1335.0279
+              "cost": 1355.1526
             },
             {
               "name": "Other",
-              "cost": 2554.5829
+              "cost": 2552.9163
             }
           ],
           "daily": [
@@ -57369,7 +57545,7 @@
             },
             {
               "date": "2026-12-01",
-              "cost": 3221.6599
+              "cost": 3345.7243
             },
             {
               "date": "2026-12-02",
@@ -57421,16 +57597,20 @@
             },
             {
               "date": "2026-12-14",
-              "cost": 186.7914
+              "cost": 1449.0258
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 707.041
             }
           ]
         },
         {
           "name": "k8s-infra-e2e-boskos-scale-002",
-          "cost": 348.9471,
-          "gross": 348.9471,
+          "cost": 349.0539,
+          "gross": 349.0539,
           "activeDays": 13,
-          "costPerActiveDay": 26.8421,
+          "costPerActiveDay": 26.8503,
           "breakdown": [
             {
               "name": "NoUsageType",
@@ -57438,51 +57618,51 @@
             },
             {
               "name": "CW:GMD-Metrics",
-              "cost": 10.6147
+              "cost": 10.6917
             },
             {
               "name": "Other",
-              "cost": 2.323
+              "cost": 2.3322
             },
             {
               "name": "CW:Requests",
-              "cost": 1.3159
+              "cost": 1.3309
             },
             {
               "name": "USE1-SC-API-Calls",
-              "cost": 0.1995
+              "cost": 0.2016
             },
             {
               "name": "CAN1-CW:Requests",
-              "cost": 0.1129
-            },
-            {
-              "name": "APN2-CW:Requests",
-              "cost": 0.1119
+              "cost": 0.1132
             },
             {
               "name": "EUW3-CW:Requests",
-              "cost": 0.1118
-            },
-            {
-              "name": "EUC1-CW:Requests",
-              "cost": 0.1108
+              "cost": 0.1128
             },
             {
               "name": "EU-CW:Requests",
-              "cost": 0.1092
+              "cost": 0.1123
+            },
+            {
+              "name": "APN2-CW:Requests",
+              "cost": 0.1109
+            },
+            {
+              "name": "APN1-CW:Requests",
+              "cost": 0.1086
+            },
+            {
+              "name": "APS1-CW:Requests",
+              "cost": 0.108
             },
             {
               "name": "APS2-CW:Requests",
-              "cost": 0.1081
-            },
-            {
-              "name": "USE2-CW:Requests",
-              "cost": 0.1063
+              "cost": 0.1074
             },
             {
               "name": "Other",
-              "cost": 0.8413
+              "cost": 0.8426
             }
           ],
           "daily": [
@@ -58824,7 +59004,7 @@
             },
             {
               "date": "2026-12-01",
-              "cost": 26.1944
+              "cost": 26.1951
             },
             {
               "date": "2026-12-02",
@@ -58876,7 +59056,11 @@
             },
             {
               "date": "2026-12-14",
-              "cost": 0.0515
+              "cost": 0.1023
+            },
+            {
+              "date": "2026-12-15",
+              "cost": 0.0553
             }
           ]
         }
@@ -58884,35 +59068,35 @@
       "breakdown": [
         {
           "name": "USE2-BoxUsage:t3a.medium",
-          "cost": 151450.5493
+          "cost": 152578.6161
         },
         {
           "name": "USE2-PublicIPv4:InUseAddress",
-          "cost": 23266.2436
+          "cost": 23457.7492
         },
         {
           "name": "USE2-BoxUsage:t3.medium",
-          "cost": 21403.5855
+          "cost": 21723.5921
         },
         {
           "name": "Dollar",
-          "cost": 11758.4204
+          "cost": 11882.4848
         },
         {
           "name": "USE2-EBS:VolumeUsage.gp3",
-          "cost": 10195.8411
+          "cost": 10266.0125
         },
         {
           "name": "USE2-DataTransfer-Regional-Bytes",
-          "cost": 8928.0832
+          "cost": 8998.4272
         },
         {
           "name": "USE2-EBS:VolumeP-IOPS.io2",
-          "cost": 5878.4985
+          "cost": 5929.0909
         },
         {
           "name": "Other",
-          "cost": 3857.8058
+          "cost": 3932.9781
         },
         {
           "name": "USE2-CPUCredits:t3a",
@@ -58924,15 +59108,15 @@
         },
         {
           "name": "USE2-BoxUsage:c8a.24xlarge",
-          "cost": 1460.1757
+          "cost": 1505.1431
         },
         {
           "name": "USE2-BoxUsage:c8a.8xlarge",
-          "cost": 1335.0279
+          "cost": 1355.1526
         },
         {
           "name": "Other",
-          "cost": 2901.207
+          "cost": 2899.638
         }
       ],
       "daily": [
@@ -60274,7 +60458,7 @@
         },
         {
           "date": "2026-12-01",
-          "cost": 3247.8543
+          "cost": 3371.9194
         },
         {
           "date": "2026-12-02",
@@ -60326,7 +60510,11 @@
         },
         {
           "date": "2026-12-14",
-          "cost": 186.8429
+          "cost": 1449.1281
+        },
+        {
+          "date": "2026-12-15",
+          "cost": 707.0963
         }
       ],
       "monthly": [
@@ -60387,8 +60575,8 @@
         },
         {
           "month": "2026-12",
-          "cost": 23377.3322,
-          "gross": 23377.3322
+          "cost": 25470.7788,
+          "gross": 25470.7788
         }
       ]
     }
